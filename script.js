@@ -152,13 +152,7 @@ document.addEventListener('DOMContentLoaded', () => {
   })
 
   // --- Google Play badge placeholder ---
-  document.querySelector('.badge.google-play')?.addEventListener('click', e => {
-    e.preventDefault()
-    showToast(lang === 'id'
-      ? '🔗 Tautan Google Play akan tersedia setelah aplikasi dipublikasikan.'
-      : '🔗 Google Play link will be available once the app is published.')
-  })
-
+  
   // --- Intersection Observer for reveal ---
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -499,17 +493,6 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // --- CTA clicks ---
-  document.querySelector('.badge.boss-cta')?.addEventListener('click', e => {
-    e.preventDefault()
-    showToast(lang === 'id'
-      ? '🔗 Akan tersedia setelah aplikasi dipublikasikan.'
-      : '🔗 Available once the app is published.')
-  })
-
-  document.getElementById('victoryCta')?.addEventListener('click', e => {
-    e.preventDefault()
-    showToast(lang === 'id'
-      ? '🔗 Akan tersedia setelah aplikasi dipublikasikan.'
-      : '🔗 Available once the app is published.')
-  })
+  
+  
 })
