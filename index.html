@@ -14,8 +14,8 @@
   <meta property="og:title" content="Word Striker — Satu Kata Bisa Mengubah Takdir">
   <meta property="og:description" content="Game puzzle kata Nusantara. Satu kata bisa mengubah takdir!">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://dbanie.github.io/wordstriker">
-  <meta property="og:image" content="https://dbanie.github.io/wordstriker/logo_game.png">
+  <meta property="og:url" content="https://wordstriker.marzuqnx.com">
+  <meta property="og:image" content="https://wordstriker.marzuqnx.com/logo_game.png">
   <meta property="og:image:width" content="512">
   <meta property="og:image:height" content="512">
   <meta property="og:locale" content="id_ID">
@@ -24,12 +24,12 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Word Striker — Satu Kata Bisa Mengubah Takdir">
   <meta name="twitter:description" content="Game puzzle kata Nusantara. Susun kata, temukan senjata rahasia, kalahkan bos!">
-  <meta name="twitter:image" content="https://dbanie.github.io/wordstriker/logo_game.png">
+  <meta name="twitter:image" content="https://wordstriker.marzuqnx.com/logo_game.png">
 
-  <link rel="canonical" href="https://dbanie.github.io/wordstriker">
-  <link rel="alternate" hreflang="id" href="https://dbanie.github.io/wordstriker">
-  <link rel="alternate" hreflang="en" href="https://dbanie.github.io/wordstriker/en">
-  <link rel="alternate" hreflang="x-default" href="https://dbanie.github.io/wordstriker">
+  <link rel="canonical" href="https://wordstriker.marzuqnx.com">
+  <link rel="alternate" hreflang="id" href="https://wordstriker.marzuqnx.com">
+  <link rel="alternate" hreflang="en" href="https://wordstriker.marzuqnx.com/en">
+  <link rel="alternate" hreflang="x-default" href="https://wordstriker.marzuqnx.com">
 
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -42,6 +42,17 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"VideoGame",
+  "name":"Word Striker",
+  "applicationCategory":"Game",
+  "operatingSystem":"Android",
+  "description":"Build words, discover secret weapons, and defeat impossible bosses.",
+  "url":"https://wordstriker.marzuqnx.com/"
+}
+</script>
 </head>
 <body>
   <canvas id="pixelParticles"></canvas>
@@ -62,6 +73,14 @@
     </div>
   </nav>
 
+  <div id="stickyBoss" class="sticky-boss hidden">
+  <span class="sticky-boss-label">👹 SI MANIS</span>
+  <div class="sticky-boss-bar">
+    <div class="sticky-boss-fill" id="stickyHpFill"></div>
+  </div>
+  <span class="sticky-boss-hp" id="stickyHpText">1,000,000 HP</span>
+</div>
+
   <section class="hero">
     <div class="hero-bg layer layer-back"></div>
     <div class="hero-glow layer layer-mid"></div>
@@ -81,7 +100,7 @@
       </div>
       <div id="bossDialog" class="boss-dialog">"Kau tak akan lolos dari Ancol..."</div>
       <div class="hero-badges">
-        <a href="#" class="badge boss-cta" data-boss-hp="1.000.000">
+        <a href="https://play.google.com/store/apps/details?id=com.dbanie.wordstriker" class="badge boss-cta" data-boss-hp="1.000.000">
           <span class="cta-icon">⚔️</span>
           <span class="cta-text">
             <span class="cta-line1">TANTANG</span>
@@ -192,10 +211,10 @@
       <div class="privacy-content">
 
         <h3 data-i18n="privacy_section_data_title">1. Data yang Kami Kumpulkan</h3>
-        <p data-i18n="privacy_section_data">Word Striker <strong>tidak</strong> mengumpulkan, menyimpan, atau membagikan data pribadi. Aplikasi berjalan sepenuhnya offline tanpa pemrosesan server.</p>
+        <p data-i18n="privacy_section_data">Word Striker <strong>tidak</strong> mengumpulkan, menyimpan, atau membagikan data pribadi. Aplikasi berjalan sepenuhnya offline tanpa pemrosesan server[...]
 
         <h3 data-i18n="privacy_section_ads_title">2. Iklan</h3>
-        <p data-i18n="privacy_section_ads">Word Striker menggunakan <strong>Google AdMob</strong> untuk rewarded video ads (opsional — tonton iklan untuk +30 detik). AdMob dapat mengumpulkan device identifiers (Advertising ID) dan data penggunaan sesuai <a href="https://policies.google.com/privacy" target="_blank">Kebijakan Privasi Google</a>. Data ini ditangani sepenuhnya oleh Google, bukan oleh pengembang aplikasi.</p>
+        <p data-i18n="privacy_section_ads">Word Striker menggunakan <strong>Google AdMob</strong> untuk rewarded video ads (opsional — tonton iklan untuk +30 detik). AdMob dapat mengumpulkan de[...]
 
         <h3 data-i18n="privacy_section_storage_title">3. Penyimpanan Lokal</h3>
         <p data-i18n="privacy_section_storage">Aplikasi menggunakan <code>shared_preferences</code> untuk menyimpan:
@@ -212,7 +231,7 @@
             <th data-i18n="privacy_table_policy">Kebijakan Privasi</th>
           </tr>
           <tr><td>Google AdMob</td><td data-i18n="privacy_table_ads_purpose">Rewarded video ads</td><td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td></tr>
-          <tr><td>Google Fonts</td><td data-i18n="privacy_table_fonts_purpose">Font game (Press Start 2P)</td><td><a href="https://developers.google.com/fonts/faq/privacy" target="_blank">Google Fonts FAQ</a></td></tr>
+          <tr><td>Google Fonts</td><td data-i18n="privacy_table_fonts_purpose">Font game (Press Start 2P)</td><td><a href="https://developers.google.com/fonts/faq/privacy" target="_blank">Google Fonts Privacy</a></td></tr>
         </table>
 
         <h3 data-i18n="privacy_section_children_title">5. Privasi Anak</h3>
@@ -230,17 +249,22 @@
     <p>⬡ WORD STRIKER &mdash; 2026</p>
     <p class="footer-small" data-i18n="footer_made">Dibuat dengan ❤️ dari Indonesia untuk dunia.</p>
     <div class="footer-links">
-      <a href="https://paypal.me/NAMA_PAYPAL_KAMU" target="_blank" class="support-btn">☕ SUPPORT</a>
+      <a href="https://paypal.me/dbanieMarzQnx" target="_blank" class="support-btn">☕ SUPPORT</a>
     </div>
   </footer>
 
   <div id="victoryOverlay" class="victory-overlay">
-    <div class="victory-box">
-      <h1>⚔️ SI MANIS DEFEATED</h1>
-      <p>The battle has ended. Will you continue your journey?</p>
-      <a href="#" class="badge google-play" id="victoryCta">DOWNLOAD NOW</a>
-    </div>
+  <div class="victory-box">
+    <button class="victory-close" id="victoryClose">✕</button>
+
+    <h1>⚔️ SI MANIS DEFEATED</h1>
+    <p>Congratulations. Only a small percentage of players ever reach this screen.</p>
+
+    <a href="https://play.google.com/store/apps/details?id=com.dbanie.wordstriker" class="badge google-play" id="victoryCta">
+      CONTINUE THE JOURNEY
+    </a>
   </div>
+</div>
 
   <div id="comboExplosion"></div>
   <div id="liveFeed"></div>
