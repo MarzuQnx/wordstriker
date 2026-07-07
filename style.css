@@ -220,6 +220,65 @@ body {
   letter-spacing: 0.5px;
 }
 
+/* --- Updates --- */
+.update-card {
+  background: linear-gradient(135deg, rgba(255,215,0,0.12), rgba(168,85,247,0.16));
+  border: 1px solid rgba(255,215,0,0.25);
+  border-radius: 16px;
+  padding: 28px 24px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.update-version {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255,215,0,0.16);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.update-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #fff;
+}
+
+.update-intro {
+  margin-bottom: 14px;
+  color: var(--text-dim);
+}
+
+.update-list {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  padding-left: 0;
+  margin-bottom: 16px;
+}
+
+.update-list li {
+  position: relative;
+  padding-left: 18px;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.update-list li::before {
+  content: '✦';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+.update-thanks {
+  color: var(--accent);
+  font-weight: 700;
+}
+
 /* --- Weapon Discovery (Hero) --- */
 .weapon-discovery {
   position: absolute;
