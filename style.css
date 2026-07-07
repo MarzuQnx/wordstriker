@@ -221,35 +221,98 @@ body {
 }
 
 /* --- Updates --- */
-.update-card {
-  background: linear-gradient(135deg, rgba(255,215,0,0.12), rgba(168,85,247,0.16));
-  border: 1px solid rgba(255,215,0,0.25);
-  border-radius: 16px;
-  padding: 28px 24px;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+.updates-section .section-heading {
+  text-align: center;
+  margin-bottom: 28px;
 }
 
-.update-version {
+.section-eyebrow {
   display: inline-block;
-  margin-bottom: 12px;
-  padding: 6px 12px;
-  border-radius: 999px;
-  background: rgba(255,215,0,0.16);
+  margin-bottom: 8px;
   color: var(--accent);
-  font-size: 12px;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.update-card {
+  background: linear-gradient(135deg, rgba(255,215,0,0.14), rgba(168,85,247,0.18));
+  border: 1px solid rgba(255,215,0,0.28);
+  border-radius: 20px;
+  padding: 28px 24px;
+  box-shadow: 0 16px 40px rgba(0,0,0,0.28);
+  position: relative;
+  overflow: hidden;
+}
+
+.update-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.08) 45%, transparent 100%);
+  pointer-events: none;
+}
+
+.update-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.update-version,
+.update-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 12px;
+  border-radius: 999px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 1px;
 }
 
+.update-version {
+  background: rgba(255,215,0,0.18);
+  color: var(--accent);
+}
+
+.update-pill {
+  background: rgba(0,212,255,0.14);
+  color: #7dd3fc;
+}
+
 .update-card h3 {
-  font-size: 20px;
-  margin-bottom: 12px;
+  font-size: clamp(18px, 3vw, 24px);
+  margin-bottom: 18px;
   color: #fff;
 }
 
+.update-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.update-panel {
+  background: rgba(13,13,26,0.45);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.accent-panel {
+  background: rgba(255,215,0,0.08);
+  border-color: rgba(255,215,0,0.16);
+}
+
 .update-intro {
-  margin-bottom: 14px;
+  margin-bottom: 12px;
   color: var(--text-dim);
+  font-weight: 600;
 }
 
 .update-list {
@@ -257,7 +320,7 @@ body {
   display: grid;
   gap: 10px;
   padding-left: 0;
-  margin-bottom: 16px;
+  margin-bottom: 0;
 }
 
 .update-list li {
@@ -277,6 +340,17 @@ body {
 .update-thanks {
   color: var(--accent);
   font-weight: 700;
+  margin-top: 6px;
+}
+
+@media (max-width: 768px) {
+  .update-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .update-card {
+    padding: 22px 16px;
+  }
 }
 
 /* --- Weapon Discovery (Hero) --- */
