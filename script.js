@@ -1,111 +1,182 @@
 const i18n = {
   id: {
     title: 'Word Striker — Satu Kata Bisa Mengubah Takdir',
-    nav_about: 'Tentang', nav_features: 'Fitur',
-    nav_screenshots: 'Screenshot', nav_privacy: 'Privasi',
+    nav_about: 'Tentang', nav_features: 'Fitur', nav_updates: 'Update',
+    nav_screenshots: 'Screenshot', nav_privacy: 'Privasi', nav_terms: 'TOS',
     hero_tagline: 'Satu kata bisa mengubah takdir.',
-    hero_sub: 'Game puzzle kata Nusantara. Susun kata, temukan senjata rahasia, kalahkan bos!',
-    google_play: 'Google Play',
+    hero_sub: 'Game puzzle kata Nusantara. Mainkan secara offline, temukan senjata rahasia, kalahkan 3 bos epik!',
+    cta_challenge: 'TANTANG',
+    bgm_on: '🔊 BGM ON',
+    bgm_off: '🔇 BGM OFF',
+    support_dev: '☕ SUPPORT DEVELOPMENT',
     about_title: 'APA ITU WORD STRIKER?',
     about_1: 'Ratusan senjata tersembunyi menunggu ditemukan — dari keris pusaka hingga nuklir pemusnah.',
-    about_2_title: 'Boss Battle',
-    about_2: 'Kalahkan Si Manis, bos mitos Ancol dengan 1.000.000 HP dan 4 skill mematikan.',
+    about_2_title: '3 Episode Boss',
+    about_2: 'Tantang Si Manis (Jakarta, 1M HP), Maung Siliwangi (Bandung, 1,2M HP), dan Leak Barong (Bali, 1,4M HP).',
     about_3_title: '4 Layer Combo',
     about_3: 'Weapon Discovery, Chain, Link & Category — makin kreatif makin dahsyat damagenya!',
-    about_4_title: 'Nuansa Nusantara',
-    about_4: 'Senjata tradisional, tokoh sejarah, alat musik — semua dari Indonesia.',
+    about_4_title: 'Offline & Dwibahasa',
+    about_4: 'Bisa dimainkan 100% offline dengan pilihan bahasa Indonesia & English serta nuansa Nusantara.',
     features_title: 'FITUR GAME',
     feature_1: '10 kata berurutan dengan huruf awal sama = damage ×5!',
     feature_2: '10 weapon discovery berturut-turut = bonus +100.000 damage!',
     feature_3: 'Koleksi semua kata yang pernah ditemukan, lengkap dengan statistik rarity.',
-    feature_4: 'Si Manis punya 4 skill: damage reduction, timer drain, regen & rage regen!',
-    feature_5: 'Nonton iklan = +30 detik waktu. Bantuan saat hampir kalah!',
+    feature_4: 'Setiap bos punya 4 skill mematikan: damage reduction, timer drain, regen & rage regen!',
+    feature_5: 'Permainan inti 100% offline! Internet opsional hanya untuk Hall of Legends & Rewarded Ads (+30s).',
+    updates_eyebrow: 'PATCH NOTES',
+    updates_title: 'UPDATE TERBARU',
+    updates_headline: 'Ekspansi 3 Episode & Dukungan Dwibahasa!',
+    updates_new_label: 'Yang baru:',
+    updates_new_1: 'Episode 2 (Bandung — Maung Siliwangi) & Episode 3 (Bali — Leak Barong)',
+    updates_new_2: 'Pilihan bahasa Indonesia (id-ID) & English (en-US)',
+    updates_new_3: 'Hall of Legends online (opsional) dengan antrean sinkronisasi otomatis',
+    updates_new_4: 'Hall of Achievement & ratusan kata rahasia Nusantara',
+    updates_focus_label: 'Fokus utama:',
+    updates_focus_1: 'Tetap 100% dapat dimainkan secara offline kapan saja',
+    updates_focus_2: 'Optimasi ukuran aset WebP & audio MP3 lebih ringan',
+    updates_focus_3: 'Peningkatan performa, stabilitas, dan keseimbangan Damage Meta',
+    updates_thanks: 'Terima kasih telah memainkan Word Striker!',
     screenshots_title: 'SCREENSHOT',
+    terms_title: 'SYARAT & KETENTUAN',
+    terms_accept_title: 'Persetujuan',
+    terms_accept: 'Dengan mengunduh dan memainkan Word Striker, Anda menyetujui ketentuan penggunaan ini.',
+    terms_license_title: 'Lisensi',
+    terms_license: 'Word Striker dilisensikan untuk penggunaan pribadi dan non-komersial.',
+    terms_ads_title: 'Iklan & Mode Offline',
+    terms_ads: 'Seluruh gameplay inti dapat dimainkan secara offline. Iklan berhadiah (rewarded ads) dan pengiriman skor Hall of Legends bersifat opsional.',
+    terms_limit_title: 'Batasan',
+    terms_limit: 'Game ini disediakan "sebagaimana adanya" tanpa jaminan tersurat maupun tersirat.',
     privacy_title: 'KEBIJAKAN PRIVASI',
-    privacy_section_data_title: '1. Data yang Kami Kumpulkan',
-    privacy_section_data: 'Word Striker <strong>tidak</strong> mengumpulkan, menyimpan, atau membagikan data pribadi. Aplikasi berjalan sepenuhnya offline tanpa pemrosesan server.',
+    privacy_section_data_title: '1. Data & Mode Offline',
+    privacy_section_data: 'Permainan inti Word Striker dapat dimainkan <strong>100% secara offline</strong> dan tidak memerlukan akun atau data pribadi. Jika Anda memilih terhubung ke internet untuk fitur opsional <strong>Hall of Legends</strong>, hanya nama panggilan (nickname), skor, kata terbaik, dan progres episode yang dikirim ke layanan leaderboard online.',
     privacy_section_ads_title: '2. Iklan',
-    privacy_section_ads: 'Word Striker menggunakan <strong>Google AdMob</strong> untuk rewarded video ads (opsional — tonton iklan untuk +30 detik). AdMob dapat mengumpulkan device identifiers (Advertising ID) dan data penggunaan sesuai <a href="https://policies.google.com/privacy" target="_blank">Kebijakan Privasi Google</a>. Data ini ditangani sepenuhnya oleh Google, bukan oleh pengembang aplikasi.',
+    privacy_section_ads: 'Word Striker menggunakan <strong>Google AdMob</strong> untuk rewarded video ads (opsional — tonton iklan untuk +30 detik). AdMob dapat mengumpulkan device identifiers (Advertising ID) dan data penggunaan sesuai <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Kebijakan Privasi Google</a>.',
     privacy_section_storage_title: '3. Penyimpanan Lokal',
-    privacy_section_storage: 'Aplikasi menggunakan <code>shared_preferences</code> untuk menyimpan:',
-    privacy_section_storage_note: 'Data ini tidak pernah meninggalkan perangkat Anda.',
+    privacy_section_storage: 'Aplikasi menggunakan <code>shared_preferences</code> untuk menyimpan progres permainan secara lokal:<br>• Kata-kata yang sudah ditemukan &amp; progres episode<br>• Total damage akumulasi &amp; preferensi bahasa<br>• Antrean skor lokal saat bermain offline<br><strong>Data lokal Anda tetap tersimpan di perangkat Anda.</strong>',
     privacy_section_third_title: '4. Layanan Pihak Ketiga',
     privacy_table_service: 'Layanan',
     privacy_table_purpose: 'Tujuan',
     privacy_table_policy: 'Kebijakan Privasi',
-    privacy_table_ads_purpose: 'Rewarded video ads',
+    privacy_table_ads_purpose: 'Rewarded video ads (opsional)',
     privacy_table_fonts_purpose: 'Font game (Press Start 2P)',
+    privacy_table_lb_purpose: 'Leaderboard Hall of Legends (opsional)',
     privacy_section_children_title: '5. Privasi Anak',
-    privacy_section_children: 'Word Striker tidak dengan sengaja mengumpulkan data dari anak di bawah 13 tahun. Aplikasi tidak memerlukan akun atau informasi pribadi.',
+    privacy_section_children: 'Word Striker tidak dengan sengaja mengumpulkan data dari anak di bawah 13 tahun. Aplikasi tidak memerlukan pendaftaran akun.',
     privacy_section_contact_title: '6. Kontak',
-    privacy_section_contact: 'Untuk pertanyaan: <a href="mailto:dbanie@email.com">dbanie@email.com</a>',
+    privacy_section_contact: 'Untuk pertanyaan mengenai privasi, hubungi pengembang melalui halaman resmi <a href="https://play.google.com/store/apps/details?id=com.dbanie.wordstriker" target="_blank" rel="noopener noreferrer">Google Play Word Striker</a>.',
     privacy_footer: 'Kebijakan ini dapat diperbarui. Perubahan akan tercermin di halaman ini.',
     footer_made: 'Dibuat dengan ❤️ dari Indonesia untuk dunia.',
+    victory_title: '⚔️ SI MANIS DEFEATED',
+    victory_desc: 'Selamat! Hanya sedikit pemain yang berhasil mencapai layar ini.',
+    victory_cta: 'LANJUTKAN PERTUALANGAN',
+    legendary_title: '⚡ PENEMUAN LEGENDARIS',
   },
   en: {
     title: 'Word Striker — One Word Can Change Destiny',
-    nav_about: 'About', nav_features: 'Features',
-    nav_screenshots: 'Screenshots', nav_privacy: 'Privacy',
+    nav_about: 'About', nav_features: 'Features', nav_updates: 'Updates',
+    nav_screenshots: 'Screenshots', nav_privacy: 'Privacy', nav_terms: 'TOS',
     hero_tagline: 'One word can change destiny.',
-    hero_sub: 'Nusantara word puzzle game. Arrange letters, discover hidden weapons, defeat the boss!',
-    google_play: 'Google Play',
+    hero_sub: 'Nusantara word puzzle game. Play offline, discover secret weapons, defeat 3 epic bosses!',
+    cta_challenge: 'CHALLENGE',
+    bgm_on: '🔊 BGM ON',
+    bgm_off: '🔇 BGM OFF',
+    support_dev: '☕ SUPPORT DEVELOPMENT',
     about_title: 'WHAT IS WORD STRIKER?',
     about_1: 'Hundreds of hidden weapons await discovery — from sacred kris blades to nuclear warheads.',
-    about_2_title: 'Boss Battle',
-    about_2: 'Defeat Si Manis, the mythical Ancol boss with 1,000,000 HP and 4 deadly skills.',
+    about_2_title: '3 Boss Episodes',
+    about_2: 'Battle Si Manis (Jakarta, 1M HP), Maung Siliwangi (Bandung, 1.2M HP), and Leak Barong (Bali, 1.4M HP).',
     about_3_title: '4 Layer Combo',
     about_3: 'Weapon Discovery, Chain, Link & Category — the more creative, the deadlier the damage!',
-    about_4_title: 'Nusantara Vibe',
-    about_4: 'Traditional weapons, historical figures, musical instruments — all from Indonesia.',
+    about_4_title: 'Offline & Bilingual',
+    about_4: 'Play 100% offline with Indonesian & English support and rich Nusantara lore.',
     features_title: 'GAME FEATURES',
     feature_1: '10 consecutive words sharing the same starting letter = damage ×5!',
     feature_2: '10 weapon discoveries in a row = +100,000 bonus damage!',
     feature_3: 'Collection of every word ever discovered, complete with rarity statistics.',
-    feature_4: 'Si Manis has 4 skills: damage reduction, timer drain, regen & rage regen!',
-    feature_5: 'Watch an ad = +30 seconds. A helping hand when you\'re about to lose!',
+    feature_4: 'Every boss has 4 deadly skills: damage reduction, timer drain, regen & rage regen!',
+    feature_5: 'Core game is 100% offline! Internet is optional only for Hall of Legends & Rewarded Ads (+30s).',
+    updates_eyebrow: 'PATCH NOTES',
+    updates_title: 'LATEST UPDATE',
+    updates_headline: '3-Episode Expansion & Bilingual Support!',
+    updates_new_label: 'What\'s new:',
+    updates_new_1: 'Episode 2 (Bandung — Maung Siliwangi) & Episode 3 (Bali — Leak Barong)',
+    updates_new_2: 'Indonesian (id-ID) & English (en-US) language selection',
+    updates_new_3: 'Optional online Hall of Legends with automatic offline-queue sync',
+    updates_new_4: 'Hall of Achievement & hundreds of secret Nusantara words',
+    updates_focus_label: 'Key focus:',
+    updates_focus_1: 'Remains 100% playable offline anytime',
+    updates_focus_2: 'WebP image & MP3 audio optimization for smaller app size',
+    updates_focus_3: 'Performance, stability, and Damage Meta balance improvements',
+    updates_thanks: 'Thank you for playing Word Striker!',
     screenshots_title: 'SCREENSHOTS',
+    terms_title: 'TERMS OF SERVICE',
+    terms_accept_title: 'Acceptance',
+    terms_accept: 'By downloading and playing Word Striker, you agree to these terms of use.',
+    terms_license_title: 'License',
+    terms_license: 'Word Striker is licensed for personal, non-commercial use.',
+    terms_ads_title: 'Ads & Offline Mode',
+    terms_ads: 'All core gameplay can be played offline. Rewarded ads and Hall of Legends score submissions are optional.',
+    terms_limit_title: 'Limitation',
+    terms_limit: 'The game is provided "as is" without express or implied warranties.',
     privacy_title: 'PRIVACY POLICY',
-    privacy_section_data_title: '1. Data We Collect',
-    privacy_section_data: 'Word Striker does <strong>not</strong> collect, store, or share any personal data. The app runs entirely offline with no server-side processing.',
+    privacy_section_data_title: '1. Data & Offline Mode',
+    privacy_section_data: 'Word Striker\'s core gameplay runs <strong>100% offline</strong> and requires no account or personal data. If you choose to go online for the optional <strong>Hall of Legends</strong> leaderboard, only your nickname, score, best word, and episode progress are submitted.',
     privacy_section_ads_title: '2. Advertising',
-    privacy_section_ads: 'Word Striker uses <strong>Google AdMob</strong> for rewarded video ads (optional — watch an ad for +30 seconds). AdMob may collect device identifiers (Advertising ID) and usage data as outlined in <a href="https://policies.google.com/privacy" target="_blank">Google\'s Privacy Policy</a>. This data is handled entirely by Google, not by the app developer.',
+    privacy_section_ads: 'Word Striker uses <strong>Google AdMob</strong> for rewarded video ads (optional — watch an ad for +30 seconds). AdMob may collect device identifiers (Advertising ID) and usage data as outlined in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google\'s Privacy Policy</a>.',
     privacy_section_storage_title: '3. Local Storage',
-    privacy_section_storage: 'The app uses <code>shared_preferences</code> to store:',
-    privacy_section_storage_note: 'This data never leaves your device.',
+    privacy_section_storage: 'The app uses <code>shared_preferences</code> to store your game progress locally:<br>• Discovered words &amp; episode progress<br>• Total accumulated damage &amp; language preference<br>• Local score queue when playing offline<br><strong>Your local data stays on your device.</strong>',
     privacy_section_third_title: '4. Third-Party Services',
     privacy_table_service: 'Service',
     privacy_table_purpose: 'Purpose',
     privacy_table_policy: 'Privacy Policy',
-    privacy_table_ads_purpose: 'Rewarded video ads',
+    privacy_table_ads_purpose: 'Rewarded video ads (optional)',
     privacy_table_fonts_purpose: 'Game font (Press Start 2P)',
+    privacy_table_lb_purpose: 'Hall of Legends leaderboard (optional)',
     privacy_section_children_title: '5. Children\'s Privacy',
-    privacy_section_children: 'Word Striker does not knowingly collect data from children under 13. The app does not require any account or personal information.',
+    privacy_section_children: 'Word Striker does not knowingly collect data from children under 13. The app does not require account registration.',
     privacy_section_contact_title: '6. Contact',
-    privacy_section_contact: 'For questions: <a href="mailto:dbanie@email.com">dbanie@email.com</a>',
+    privacy_section_contact: 'For privacy inquiries, contact the developer via the official <a href="https://play.google.com/store/apps/details?id=com.dbanie.wordstriker" target="_blank" rel="noopener noreferrer">Word Striker Google Play page</a>.',
     privacy_footer: 'This policy may be updated. Changes will be reflected on this page.',
     footer_made: 'Made with ❤️ from Indonesia for the world.',
+    victory_title: '⚔️ SI MANIS DEFEATED',
+    victory_desc: 'Congratulations. Only a small percentage of players ever reach this screen.',
+    victory_cta: 'CONTINUE THE JOURNEY',
+    legendary_title: '⚡ LEGENDARY DISCOVERY',
   },
 }
 
 let lang = localStorage.getItem('wordstriker_lang') || 'id'
+if (!i18n[lang]) lang = 'id'
+
+const htmlKeys = new Set([
+  'privacy_section_data',
+  'privacy_section_ads',
+  'privacy_section_storage',
+  'privacy_section_contact',
+])
 
 function applyLanguage(l) {
-  lang = l
-  localStorage.setItem('wordstriker_lang', l)
-  document.documentElement.lang = l
+  lang = i18n[l] ? l : 'id'
+  localStorage.setItem('wordstriker_lang', lang)
+  document.documentElement.lang = lang
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.dataset.i18n
-    const text = i18n[l]?.[key]
-    if (text !== undefined) el.innerHTML = text
+    const text = i18n[lang]?.[key]
+    if (text === undefined) return
+    if (htmlKeys.has(key)) {
+      el.innerHTML = text
+    } else {
+      el.textContent = text
+    }
   })
   const btn = document.getElementById('langToggle')
-  if (btn) btn.textContent = l === 'id' ? 'EN' : 'ID'
+  if (btn) btn.textContent = lang === 'id' ? 'EN' : 'ID'
   const desc = document.querySelector('meta[name="description"]')
   if (desc) {
     desc.setAttribute('content',
-      l === 'id'
-        ? 'Word Striker — Game puzzle kata Nusantara. Susun kata, temukan senjata, kalahkan bos!'
-        : 'Word Striker — Nusantara word puzzle game. Arrange letters, discover weapons, defeat the boss!')
+      lang === 'id'
+        ? 'Word Striker — Game puzzle kata Nusantara. Mainkan offline, susun kata, temukan senjata, kalahkan 3 bos!'
+        : 'Word Striker — Nusantara word puzzle game. Play offline, build words, discover weapons, defeat 3 bosses!')
   }
 }
 
@@ -116,54 +187,36 @@ document.addEventListener('DOMContentLoaded', () => {
     applyLanguage(lang === 'id' ? 'en' : 'id')
   })
 
-  // --- Scroll navbar ---
-  const navbar = document.querySelector('.navbar')
-  let ticking = false
-  window.addEventListener('scroll', () => {
-    if (!ticking) {
-      requestAnimationFrame(() => {
-        navbar.style.borderBottomColor = window.scrollY > 40
-          ? 'rgba(255,255,255,0.1)' : 'rgba(255,255,255,0.04)'
-        ticking = false
-      })
-      ticking = true
-    }
-  })
-
-  // --- Toast ---
-  function showToast(msg) {
-    const el = document.getElementById('toast')
-    el.textContent = msg
-    el.classList.remove('hidden')
-    setTimeout(() => el.classList.add('hidden'), 3000)
-  }
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
   // --- Smooth scroll for nav links ---
-  document.querySelectorAll('.nav-links a').forEach(a => {
+  document.querySelectorAll('.nav-links a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
-      e.preventDefault()
-      const id = a.getAttribute('href').slice(1)
+      const href = a.getAttribute('href')
+      if (!href || href.length < 2) return
+      const id = href.slice(1)
       const target = document.getElementById(id)
       if (target) {
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' })
+        e.preventDefault()
+        target.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'start' })
         history.replaceState(null, '', '#' + id)
       }
     })
   })
 
-  // --- Google Play badge placeholder ---
-  
   // --- Intersection Observer for reveal ---
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
         entry.target.style.opacity = '1'
         entry.target.style.transform = 'translateY(0)'
+        observer.unobserve(entry.target)
       }
     })
-  }, { threshold: 0.15 })
+  }, { threshold: 0.08 })
 
-  document.querySelectorAll('.section, .about-card, .feature-item, .screenshot-img').forEach(el => {
+  document.querySelectorAll('.section, .about-card, .feature-item, .phone').forEach(el => {
+    if (prefersReducedMotion) return
     el.style.opacity = '0'
     el.style.transform = 'translateY(24px)'
     el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out'
@@ -179,7 +232,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // --- Pixel Particles ---
   const canvas = document.getElementById('pixelParticles')
-  if (canvas) {
+  if (canvas && !prefersReducedMotion) {
     const ctx = canvas.getContext('2d')
     function resizeCanvas() {
       canvas.width = window.innerWidth
@@ -195,13 +248,15 @@ document.addEventListener('DOMContentLoaded', () => {
       alpha: Math.random() * 0.5 + 0.2,
     }))
     function animateParticles() {
-      ctx.clearRect(0, 0, canvas.width, canvas.height)
-      particles.forEach(p => {
-        p.y -= p.speed
-        if (p.y < -10) { p.y = canvas.height + 10; p.x = Math.random() * canvas.width }
-        ctx.fillStyle = `rgba(255,215,0,${p.alpha})`
-        ctx.fillRect(Math.round(p.x), Math.round(p.y), p.size, p.size)
-      })
+      if (!document.hidden && ctx) {
+        ctx.clearRect(0, 0, canvas.width, canvas.height)
+        particles.forEach(p => {
+          p.y -= p.speed
+          if (p.y < -10) { p.y = canvas.height + 10; p.x = Math.random() * canvas.width }
+          ctx.fillStyle = `rgba(255,215,0,${p.alpha})`
+          ctx.fillRect(Math.round(p.x), Math.round(p.y), p.size, p.size)
+        })
+      }
       requestAnimationFrame(animateParticles)
     }
     animateParticles()
@@ -209,7 +264,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // --- Hero Parallax ---
   const layers = document.querySelectorAll('.layer')
-  if (layers.length) {
+  if (layers.length && !prefersReducedMotion) {
     window.addEventListener('mousemove', e => {
       const x = (e.clientX / window.innerWidth - 0.5)
       const y = (e.clientY / window.innerHeight - 0.5)
@@ -234,9 +289,9 @@ document.addEventListener('DOMContentLoaded', () => {
   if (phones.length) {
     let active = 0
     setInterval(() => {
+      if (document.hidden) return
       phones.forEach(p => p.classList.remove('active'))
-      active++
-      if (active >= phones.length) active = 0
+      active = (active + 1) % phones.length
       phones[active].classList.add('active')
     }, 3000)
   }
@@ -247,14 +302,15 @@ document.addEventListener('DOMContentLoaded', () => {
   if (weaponEl) {
     let weaponIndex = 0
     setInterval(() => {
+      if (document.hidden) return
       weaponEl.textContent = weaponNames[weaponIndex]
-      weaponIndex++
-      if (weaponIndex >= weaponNames.length) weaponIndex = 0
+      weaponIndex = (weaponIndex + 1) % weaponNames.length
     }, 8000)
   }
 
   // --- Combo Blast ---
   function comboBlast(text) {
+    if (prefersReducedMotion) return
     const el = document.createElement('div')
     el.className = 'combo-hit'
     el.textContent = text
@@ -279,7 +335,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // --- Live Feed ---
   const feedContainer = document.getElementById('liveFeed')
   function showFeed(msg) {
-    if (!feedContainer) return
+    if (!feedContainer || document.hidden) return
     const el = document.createElement('div')
     el.className = 'feed-item'
     el.textContent = msg
@@ -298,71 +354,76 @@ document.addEventListener('DOMContentLoaded', () => {
   // --- BGM ---
   const bgm = document.getElementById('battleBgm')
   const bgmBtn = document.getElementById('bgmToggle')
-  let bgmStarted = false
-  async function startBgm() {
-    if (bgmStarted || !bgm) return
-    try {
-      bgm.volume = 0.35
-      await bgm.play()
-      bgmStarted = true
-    } catch (_) {}
+  function updateBgmUi(playing) {
+    if (!bgmBtn) return
+    bgmBtn.dataset.i18n = playing ? 'bgm_on' : 'bgm_off'
+    bgmBtn.textContent = i18n[lang]?.[playing ? 'bgm_on' : 'bgm_off'] || (playing ? '🔊 BGM ON' : '🔇 BGM OFF')
+    bgmBtn.setAttribute('aria-pressed', String(playing))
   }
-  document.addEventListener('click', startBgm, { once: true })
   bgmBtn?.addEventListener('click', async () => {
-    if (bgm.paused) {
-      await bgm.play()
-      bgmBtn.textContent = '🔊 BGM ON'
-    } else {
-      bgm.pause()
-      bgmBtn.textContent = '🔇 BGM OFF'
+    if (!bgm) return
+    try {
+      if (bgm.paused) {
+        bgm.volume = 0.35
+        await bgm.play()
+        updateBgmUi(true)
+      } else {
+        bgm.pause()
+        updateBgmUi(false)
+      }
+    } catch (_) {
+      updateBgmUi(false)
     }
   })
 
-  // ============================================================
-  // FIX 1: Victory Overlay — Close Button
-  // ============================================================
+  // --- Victory Overlay Close ---
+  let victoryDismissed = false
   document.getElementById('victoryClose')?.addEventListener('click', () => {
+    victoryDismissed = true
     document.getElementById('victoryOverlay')?.classList.remove('show')
   })
 
-  // ============================================================
-  // FIX 2: Sticky Boss HP Bar
-  // ============================================================
-  const stickyBoss   = document.getElementById('stickyBoss')
+  // --- Sticky Boss HP Bar ---
+  const stickyBoss = document.getElementById('stickyBoss')
   const stickyHpFill = document.getElementById('stickyHpFill')
   const stickyHpText = document.getElementById('stickyHpText')
-
-  // Show sticky bar only after user scrolls past the hero section
   const heroSection = document.querySelector('.hero')
   if (heroSection && stickyBoss) {
     const heroObserver = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
-        if (!entry.isIntersecting) {
-          stickyBoss.classList.remove('hidden')
-        } else {
-          stickyBoss.classList.add('hidden')
-        }
+        stickyBoss.classList.toggle('hidden', entry.isIntersecting)
       })
     }, { threshold: 0.1 })
     heroObserver.observe(heroSection)
   }
 
   // --- Scroll Boss HP + Dialog + Rage ---
+  const navbar = document.querySelector('.navbar')
   const bossHpFill = document.getElementById('bossHpFill')
   const bossHpText = document.getElementById('bossHpText')
   const bossDialog = document.getElementById('bossDialog')
 
   const dialogs = [
-    { at: 0,   text: '"Kau tak akan lolos dari Ancol..."' },
+    { at: 0, text: '"Kau tak akan lolos dari Ancol..."' },
     { at: 0.2, text: '"Aku mulai tertarik..."' },
     { at: 0.4, text: '"Kekuatanmu meningkat..."' },
     { at: 0.6, text: '"Mustahil..."' },
     { at: 0.8, text: '"Tidak... ini belum berakhir..."' },
   ]
 
-  let lastDialogIdx  = -1
-  let rageTriggered  = false
-  let rageTextEl     = null
+  let lastDialogIdx = -1
+  let dialogTimer = null
+  let rageTriggered = false
+  let scrollTicking = false
+
+  function setBossHpDisplay(pct, hpValue) {
+    const widthPct = `${pct}%`
+    const hpLabel = `${hpValue.toLocaleString()} HP`
+    if (bossHpFill) bossHpFill.style.width = widthPct
+    if (bossHpText) bossHpText.textContent = hpLabel
+    if (stickyHpFill) stickyHpFill.style.width = widthPct
+    if (stickyHpText) stickyHpText.textContent = hpLabel
+  }
 
   function triggerRage() {
     if (rageTriggered) return
@@ -370,80 +431,83 @@ document.addEventListener('DOMContentLoaded', () => {
 
     setTimeout(() => {
       bossHpFill?.classList.add('rage')
-      bossHpFill && (bossHpFill.style.width = '50%')
       stickyHpFill?.classList.add('rage')
-      stickyHpFill && (stickyHpFill.style.width = '50%')
+      setBossHpDisplay(50, 500000)
       comboBlast('RAGE MODE')
     }, 500)
 
     setTimeout(() => {
       bossHpFill?.classList.remove('rage')
       bossHpFill?.classList.add('rage-red')
-      bossHpFill && (bossHpFill.style.width = '15%')
       stickyHpFill?.classList.remove('rage')
       stickyHpFill?.classList.add('rage-red')
-      stickyHpFill && (stickyHpFill.style.width = '15%')
+      setBossHpDisplay(15, 150000)
     }, 3000)
 
     setTimeout(() => {
       bossHpFill?.classList.remove('rage-red')
       bossHpFill?.classList.add('rage-dead')
-      bossHpFill && (bossHpFill.style.width = '3%')
       stickyHpFill?.classList.remove('rage-red')
       stickyHpFill?.classList.add('rage-dead')
-      stickyHpFill && (stickyHpFill.style.width = '3%')
+      setBossHpDisplay(3, 30000)
     }, 5500)
 
-    rageTextEl = document.createElement('div')
+    const rageTextEl = document.createElement('div')
     rageTextEl.className = 'boss-rage-text'
     rageTextEl.textContent = '⚡ SI MANIS RAGE MODE ⚡'
-    const bossUi = document.querySelector('.boss-ui')
-    if (bossUi) bossUi.appendChild(rageTextEl)
+    document.querySelector('.boss-ui')?.appendChild(rageTextEl)
 
-    document.body.classList.add('shake')
-    setTimeout(() => document.body.classList.remove('shake'), 300)
+    if (!prefersReducedMotion) {
+      document.body.classList.add('shake')
+      setTimeout(() => document.body.classList.remove('shake'), 300)
+    }
   }
 
   window.addEventListener('scroll', () => {
-    const max      = document.documentElement.scrollHeight - window.innerHeight
-    const progress = Math.min(window.scrollY / max, 1)
-
-    // HP drain — main boss UI + sticky bar
-    if (!rageTriggered) {
-      const hp       = Math.max(0, 1000000 - Math.floor(1000000 * progress))
-      const widthPct = (1 - progress) * 100 + '%'
-      const hpLabel  = hp.toLocaleString() + ' HP'
-
-      if (bossHpFill) bossHpFill.style.width = widthPct
-      if (bossHpText) bossHpText.textContent  = hpLabel
-      if (stickyHpFill) stickyHpFill.style.width = widthPct
-      if (stickyHpText) stickyHpText.textContent  = hpLabel
-    }
-
-    // Dialog
-    for (let i = dialogs.length - 1; i >= 0; i--) {
-      if (progress >= dialogs[i].at) {
-        if (lastDialogIdx !== i && bossDialog) {
-          lastDialogIdx = i
-          bossDialog.textContent = dialogs[i].text
-          bossDialog.classList.add('show')
-          setTimeout(() => bossDialog.classList.remove('show'), 4000)
-        }
-        break
+    if (scrollTicking) return
+    scrollTicking = true
+    requestAnimationFrame(() => {
+      scrollTicking = false
+      if (navbar) {
+        navbar.style.borderBottomColor = window.scrollY > 40
+          ? 'rgba(255,255,255,0.1)' : 'rgba(255,255,255,0.04)'
       }
-    }
 
-    // Rage
-    if (progress >= 0.7 && !rageTriggered) triggerRage()
+      const max = document.documentElement.scrollHeight - window.innerHeight
+      if (max <= 0) return
+      const progress = Math.max(0, Math.min(window.scrollY / max, 1))
 
-    // Victory
-    const victoryEl = document.getElementById('victoryOverlay')
-    if (victoryEl && progress > 0.98) victoryEl.classList.add('show')
+      if (!rageTriggered) {
+        const hp = Math.max(0, 1000000 - Math.floor(1000000 * progress))
+        setBossHpDisplay((1 - progress) * 100, hp)
+      }
+
+      for (let i = dialogs.length - 1; i >= 0; i--) {
+        if (progress >= dialogs[i].at) {
+          if (lastDialogIdx !== i && bossDialog) {
+            lastDialogIdx = i
+            bossDialog.textContent = dialogs[i].text
+            bossDialog.classList.add('show')
+            clearTimeout(dialogTimer)
+            dialogTimer = setTimeout(() => bossDialog.classList.remove('show'), 4000)
+          }
+          break
+        }
+      }
+
+      if (progress >= 0.7 && !rageTriggered) triggerRage()
+
+      const victoryEl = document.getElementById('victoryOverlay')
+      if (victoryEl && progress > 0.98 && !victoryDismissed) {
+        victoryEl.classList.add('show')
+      }
+    })
   })
 
   // --- Secret Combo Keyboard ---
   let typed = ''
   window.addEventListener('keydown', e => {
+    if (e.key.length !== 1) return
     typed += e.key.toUpperCase()
     if (typed.length > 10) typed = typed.slice(-10)
     const combos = ['RAJA', 'KERIS', 'GATOTKACA', 'KERAJAAN', 'SEMAR']
@@ -458,41 +522,39 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // --- Pixel Fog ---
   const fogCanvas = document.getElementById('pixelFog')
-  if (fogCanvas) {
+  if (fogCanvas && !prefersReducedMotion) {
     const fctx = fogCanvas.getContext('2d')
     function resizeFog() {
-      fogCanvas.width  = window.innerWidth
+      fogCanvas.width = window.innerWidth
       fogCanvas.height = window.innerHeight
     }
     resizeFog()
     window.addEventListener('resize', resizeFog)
     const fogPixels = Array.from({ length: 120 }, () => ({
-      x:      Math.random() * fogCanvas.width,
-      y:      Math.random() * fogCanvas.height,
-      size:   Math.random() * 6 + 2,
+      x: Math.random() * fogCanvas.width,
+      y: Math.random() * fogCanvas.height,
+      size: Math.random() * 6 + 2,
       speedX: (Math.random() - 0.5) * 0.3,
       speedY: (Math.random() - 0.5) * 0.15,
-      alpha:  Math.random() * 0.03 + 0.01,
-      color:  ['rgba(255,0,255,', 'rgba(0,212,255,', 'rgba(255,255,255,'][Math.floor(Math.random() * 3)]
+      alpha: Math.random() * 0.03 + 0.01,
+      color: ['rgba(255,0,255,', 'rgba(0,212,255,', 'rgba(255,255,255,'][Math.floor(Math.random() * 3)]
     }))
     function animateFog() {
-      fctx.clearRect(0, 0, fogCanvas.width, fogCanvas.height)
-      fogPixels.forEach(p => {
-        p.x += p.speedX
-        p.y += p.speedY
-        if (p.x < -10) p.x = fogCanvas.width  + 10
-        if (p.x > fogCanvas.width  + 10) p.x = -10
-        if (p.y < -10) p.y = fogCanvas.height + 10
-        if (p.y > fogCanvas.height + 10) p.y = -10
-        fctx.fillStyle = p.color + p.alpha + ')'
-        fctx.fillRect(Math.round(p.x), Math.round(p.y), p.size, p.size)
-      })
+      if (!document.hidden && fctx) {
+        fctx.clearRect(0, 0, fogCanvas.width, fogCanvas.height)
+        fogPixels.forEach(p => {
+          p.x += p.speedX
+          p.y += p.speedY
+          if (p.x < -10) p.x = fogCanvas.width + 10
+          if (p.x > fogCanvas.width + 10) p.x = -10
+          if (p.y < -10) p.y = fogCanvas.height + 10
+          if (p.y > fogCanvas.height + 10) p.y = -10
+          fctx.fillStyle = p.color + p.alpha + ')'
+          fctx.fillRect(Math.round(p.x), Math.round(p.y), p.size, p.size)
+        })
+      }
       requestAnimationFrame(animateFog)
     }
     animateFog()
   }
-
-  // --- CTA clicks ---
-  
-  
 })

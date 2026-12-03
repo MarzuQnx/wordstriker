@@ -3,36 +3,36 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Word Striker — Game puzzle kata Nusantara. Susun kata, temukan senjata, kalahkan bos!">
+  <meta name="description" content="Word Striker — Game puzzle kata Nusantara. Mainkan offline, susun kata, temukan senjata rahasia, dan kalahkan 3 bos epik!">
   <meta name="theme-color" content="#0D0D1A">
   <meta name="msapplication-TileColor" content="#0D0D1A">
   <meta name="application-name" content="Word Striker">
-  <meta name="keywords" content="word striker, game puzzle, kata nusantara, hidden combo, boss battle, si manis, ancol, game indonesia, puzzle kata, word game">
+  <meta name="keywords" content="word striker, game puzzle, kata nusantara, hidden combo, boss battle, si manis, maung siliwangi, leak barong, game indonesia, puzzle kata, word game, offline game">
   <meta name="author" content="dbanie">
   <meta name="robots" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
 
   <meta property="og:title" content="Word Striker — Satu Kata Bisa Mengubah Takdir">
-  <meta property="og:description" content="Game puzzle kata Nusantara. Satu kata bisa mengubah takdir!">
+  <meta property="og:description" content="Game puzzle kata Nusantara. Mainkan offline atau taklukkan Hall of Legends!">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://wordstriker.marzuqnx.com">
-  <meta property="og:image" content="https://wordstriker.marzuqnx.com/logo_game.png">
-  <meta property="og:image:width" content="512">
-  <meta property="og:image:height" content="512">
+  <meta property="og:url" content="https://wordstriker.marzuqnx.com/">
+  <meta property="og:image" content="https://wordstriker.marzuqnx.com/logo_game.webp">
+  <meta property="og:image:width" content="528">
+  <meta property="og:image:height" content="528">
   <meta property="og:locale" content="id_ID">
+  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:site_name" content="Word Striker">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Word Striker — Satu Kata Bisa Mengubah Takdir">
-  <meta name="twitter:description" content="Game puzzle kata Nusantara. Susun kata, temukan senjata rahasia, kalahkan bos!">
-  <meta name="twitter:image" content="https://wordstriker.marzuqnx.com/logo_game.png">
+  <meta name="twitter:description" content="Game puzzle kata Nusantara. Mainkan offline, temukan senjata rahasia, kalahkan 3 bos!">
+  <meta name="twitter:image" content="https://wordstriker.marzuqnx.com/logo_game.webp">
 
-  <link rel="canonical" href="https://wordstriker.marzuqnx.com">
-  <link rel="alternate" hreflang="id" href="https://wordstriker.marzuqnx.com">
-  <link rel="alternate" hreflang="en" href="https://wordstriker.marzuqnx.com/en">
-  <link rel="alternate" hreflang="x-default" href="https://wordstriker.marzuqnx.com">
+  <link rel="canonical" href="https://wordstriker.marzuqnx.com/">
+  <link rel="alternate" hreflang="id" href="https://wordstriker.marzuqnx.com/">
+  <link rel="alternate" hreflang="x-default" href="https://wordstriker.marzuqnx.com/">
 
   <link rel="icon" type="image/x-icon" href="favicon.ico">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
@@ -43,275 +43,289 @@
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"VideoGame",
-  "name":"Word Striker",
-  "applicationCategory":"Game",
-  "operatingSystem":"Android",
-  "description":"Build words, discover secret weapons, and defeat impossible bosses.",
-  "url":"https://wordstriker.marzuqnx.com/"
-}
-</script>
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "Word Striker",
+    "applicationCategory": "Game",
+    "operatingSystem": "Android",
+    "softwareVersion": "1.4.0",
+    "inLanguage": ["id", "en"],
+    "author": {
+      "@type": "Person",
+      "name": "dbanie"
+    },
+    "image": "https://wordstriker.marzuqnx.com/logo_game.webp",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.dbanie.wordstriker",
+    "description": "Build words offline, discover secret Nusantara weapons, and defeat 3 epic bosses across Jakarta, Bandung, and Bali.",
+    "url": "https://wordstriker.marzuqnx.com/"
+  }
+  </script>
 </head>
 <body>
-  <canvas id="pixelParticles"></canvas>
-  <canvas id="pixelFog"></canvas>
-  <nav class="navbar">
+  <canvas id="pixelParticles" aria-hidden="true"></canvas>
+  <canvas id="pixelFog" aria-hidden="true"></canvas>
+  <nav class="navbar" aria-label="Main Navigation">
     <div class="nav-inner">
-      <span class="nav-logo">⬡ WORD STRIKER</span>
+      <span class="nav-logo"><span aria-hidden="true">⬡</span> WORD STRIKER</span>
       <div class="nav-right">
         <div class="nav-links">
           <a href="#about" data-i18n="nav_about">Tentang</a>
           <a href="#features" data-i18n="nav_features">Fitur</a>
+          <a href="#updates" data-i18n="nav_updates">Update</a>
           <a href="#screenshots" data-i18n="nav_screenshots">Screenshot</a>
           <a href="#privacy" data-i18n="nav_privacy">Privasi</a>
-          <a href="#terms">TOS</a>
+          <a href="#terms" data-i18n="nav_terms">TOS</a>
         </div>
         <button class="lang-toggle" id="langToggle" aria-label="Switch language">EN</button>
       </div>
     </div>
   </nav>
 
-  <div id="stickyBoss" class="sticky-boss hidden">
-  <span class="sticky-boss-label">👹 SI MANIS</span>
-  <div class="sticky-boss-bar">
-    <div class="sticky-boss-fill" id="stickyHpFill"></div>
+  <div id="stickyBoss" class="sticky-boss hidden" aria-live="polite">
+    <span class="sticky-boss-label">👹 SI MANIS</span>
+    <div class="sticky-boss-bar">
+      <div class="sticky-boss-fill" id="stickyHpFill"></div>
+    </div>
+    <span class="sticky-boss-hp" id="stickyHpText">1,000,000 HP</span>
   </div>
-  <span class="sticky-boss-hp" id="stickyHpText">1,000,000 HP</span>
-</div>
 
-  <section class="hero">
-    <div class="hero-bg layer layer-back"></div>
-    <div class="hero-glow layer layer-mid"></div>
-    <div class="weapon-discovery">KERIS</div>
-    <img src="boss.png" class="boss-float">
-    <div class="hero-content">
-      <img src="logo_game.png" class="hero-logo">
-      <h1 class="hero-title">WORD<br>STRIKER</h1>
-      <p class="hero-tagline" data-i18n="hero_tagline">Satu kata bisa mengubah takdir.</p>
-      <p class="hero-sub" data-i18n="hero_sub">Game puzzle kata Nusantara. Susun kata, temukan senjata rahasia, kalahkan bos!</p>
-      <div class="boss-ui">
-        <div class="boss-label">SI MANIS</div>
-        <div class="boss-hp-bar">
-          <div class="boss-hp-fill" id="bossHpFill"></div>
-        </div>
-        <div id="bossHpText" class="boss-hp-text">1,000,000 HP</div>
-      </div>
-      <div id="bossDialog" class="boss-dialog">"Kau tak akan lolos dari Ancol..."</div>
-      <div class="hero-badges">
-        <a href="https://play.google.com/store/apps/details?id=com.dbanie.wordstriker" class="badge boss-cta" data-boss-hp="1.000.000">
-          <span class="cta-icon">⚔️</span>
-          <span class="cta-text">
-            <span class="cta-line1">TANTANG</span>
-            <span class="cta-line2">SI MANIS</span>
-          </span>
-          <span class="cta-hp">HP: 1,000,000</span>
-        </a>
-      </div>
-      <div class="audio-controls">
-        <button id="bgmToggle" class="audio-btn">🔊 BGM ON</button>
-        <a href="https://paypal.me/dbanieMarzQnx" target="_blank" class="support-btn">☕ SUPPORT DEVELOPMENT</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="about" class="section">
-    <div class="section-inner">
-      <h2 class="section-title" data-i18n="about_title">APA ITU WORD STRIKER?</h2>
-      <div class="about-grid">
-        <div class="about-card">
-          <div class="about-icon">⚔️</div>
-          <h3>Hidden Combo</h3>
-          <p data-i18n="about_1">Ratusan senjata tersembunyi menunggu ditemukan — dari keris pusaka hingga nuklir pemusnah.</p>
-        </div>
-        <div class="about-card">
-          <div class="about-icon">👹</div>
-          <h3 data-i18n="about_2_title">Boss Battle</h3>
-          <p data-i18n="about_2">Kalahkan Si Manis, bos mitos Ancol dengan 1.000.000 HP dan 4 skill mematikan.</p>
-        </div>
-        <div class="about-card">
-          <div class="about-icon">🧩</div>
-          <h3 data-i18n="about_3_title">4 Layer Combo</h3>
-          <p data-i18n="about_3">Weapon Discovery, Chain, Link &amp; Category — makin kreatif makin dahsyat damagenya!</p>
-        </div>
-        <div class="about-card">
-          <div class="about-icon">🇮🇩</div>
-          <h3 data-i18n="about_4_title">Nuansa Nusantara</h3>
-          <p data-i18n="about_4">Senjata tradisional, tokoh sejarah, alat musik — semua dari Indonesia.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="features" class="section section-dark">
-    <div class="section-inner">
-      <h2 class="section-title" data-i18n="features_title">FITUR GAME</h2>
-      <div class="features-list">
-        <div class="feature-item">
-          <span class="feature-tag" style="background:#ffd70033;color:#ffd700">OMEGA LINK</span>
-          <span data-i18n="feature_1">10 kata berurutan dengan huruf awal sama = damage ×5!</span>
-        </div>
-        <div class="feature-item">
-          <span class="feature-tag" style="background:#a855f733;color:#a855f7">MYSTIC COMBO</span>
-          <span data-i18n="feature_2">10 weapon discovery berturut-turut = bonus +100.000 damage!</span>
-        </div>
-        <div class="feature-item">
-          <span class="feature-tag" style="background:#22c55e33;color:#22c55e">ACHIEVEMENTS</span>
-          <span data-i18n="feature_3">Koleksi semua kata yang pernah ditemukan, lengkap dengan statistik rarity.</span>
-        </div>
-        <div class="feature-item">
-          <span class="feature-tag" style="background:#3b82f633;color:#3b82f6">BOSS SKILLS</span>
-          <span data-i18n="feature_4">Si Manis punya 4 skill: damage reduction, timer drain, regen &amp; rage regen!</span>
-        </div>
-        <div class="feature-item">
-          <span class="feature-tag" style="background:#ef444433;color:#ef4444">REWARDED ADS</span>
-          <span data-i18n="feature_5">Nonton iklan = +30 detik waktu. Bantuan saat hampir kalah!</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="updates" class="section section-dark updates-section">
-    <div class="section-inner">
-      <div class="section-heading">
-        <span class="section-eyebrow">PATCH NOTES</span>
-        <h2 class="section-title">UPDATE TERBARU</h2>
-      </div>
-      <div class="update-card">
-        <div class="update-card-head">
-          <span class="update-version">v1.2.0</span>
-          <span class="update-pill">PATCH NOTE</span>
-        </div>
-        <h3>Pembaruan besar Word Striker!</h3>
-        <div class="update-grid">
-          <div class="update-panel">
-            <p class="update-intro">Yang baru:</p>
-            <ul class="update-list">
-              <li>Hall of Legends kini tersimpan secara online</li>
-              <li>Kategori leaderboard baru: World First Kill, Speed Kill, dan lainnya</li>
-              <li>Hall of Achievement baru</li>
-              <li>Penambahan kata rahasia dan kategori baru</li>
-            </ul>
+  <main>
+    <section class="hero">
+      <div class="hero-bg layer layer-back"></div>
+      <div class="hero-glow layer layer-mid"></div>
+      <div class="weapon-discovery" aria-hidden="true">KERIS</div>
+      <img src="boss.webp" alt="Si Manis — Boss Episode 1 Word Striker" width="504" height="504" class="boss-float">
+      <div class="hero-content">
+        <img src="logo_game.webp" alt="Logo Word Striker" width="528" height="528" class="hero-logo">
+        <h1 class="hero-title">WORD<br>STRIKER</h1>
+        <p class="hero-tagline" data-i18n="hero_tagline">Satu kata bisa mengubah takdir.</p>
+        <p class="hero-sub" data-i18n="hero_sub">Game puzzle kata Nusantara. Mainkan secara offline, temukan senjata rahasia, kalahkan 3 bos epik!</p>
+        <div class="boss-ui">
+          <div class="boss-label">SI MANIS</div>
+          <div class="boss-hp-bar">
+            <div class="boss-hp-fill" id="bossHpFill"></div>
           </div>
-          <div class="update-panel accent-panel">
-            <p class="update-intro">Fokus utama:</p>
-            <ul class="update-list">
-              <li>Sistem Damage Meta baru untuk pertarungan lebih strategis</li>
-              <li>Perbaikan perhitungan Seed, Combo, Omega Link, dan Chain Combo</li>
-              <li>Berbagai easter egg baru dan peningkatan performa</li>
-            </ul>
+          <div id="bossHpText" class="boss-hp-text">1,000,000 HP</div>
+        </div>
+        <div id="bossDialog" class="boss-dialog">"Kau tak akan lolos dari Ancol..."</div>
+        <div class="hero-badges">
+          <a href="https://play.google.com/store/apps/details?id=com.dbanie.wordstriker" target="_blank" rel="noopener noreferrer" class="badge boss-cta" data-boss-hp="1.000.000">
+            <span class="cta-icon" aria-hidden="true">⚔️</span>
+            <span class="cta-text">
+              <span class="cta-line1" data-i18n="cta_challenge">TANTANG</span>
+              <span class="cta-line2">SI MANIS</span>
+            </span>
+            <span class="cta-hp">HP: 1,000,000</span>
+          </a>
+        </div>
+        <div class="audio-controls">
+          <button id="bgmToggle" class="audio-btn" aria-pressed="false" data-i18n="bgm_off">🔇 BGM OFF</button>
+          <a href="https://paypal.me/dbanieMarzQnx" target="_blank" rel="noopener noreferrer" class="support-btn" data-i18n="support_dev">☕ SUPPORT DEVELOPMENT</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-inner">
+        <h2 class="section-title" data-i18n="about_title">APA ITU WORD STRIKER?</h2>
+        <div class="about-grid">
+          <div class="about-card">
+            <div class="about-icon" aria-hidden="true">⚔️</div>
+            <h3>Hidden Combo</h3>
+            <p data-i18n="about_1">Ratusan senjata tersembunyi menunggu ditemukan — dari keris pusaka hingga nuklir pemusnah.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-icon" aria-hidden="true">👹</div>
+            <h3 data-i18n="about_2_title">3 Episode Boss</h3>
+            <p data-i18n="about_2">Tantang Si Manis (Jakarta, 1M HP), Maung Siliwangi (Bandung, 1,2M HP), dan Leak Barong (Bali, 1,4M HP).</p>
+          </div>
+          <div class="about-card">
+            <div class="about-icon" aria-hidden="true">🧩</div>
+            <h3 data-i18n="about_3_title">4 Layer Combo</h3>
+            <p data-i18n="about_3">Weapon Discovery, Chain, Link &amp; Category — makin kreatif makin dahsyat damagenya!</p>
+          </div>
+          <div class="about-card">
+            <div class="about-icon" aria-hidden="true">🇮🇩</div>
+            <h3 data-i18n="about_4_title">Offline &amp; Dwibahasa</h3>
+            <p data-i18n="about_4">Bisa dimainkan 100% offline dengan pilihan bahasa Indonesia &amp; English serta nuansa Nusantara.</p>
           </div>
         </div>
-        <p class="update-thanks">Terima kasih telah memainkan Word Striker!</p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="screenshots" class="section">
-    <div class="section-inner">
-      <h2 class="section-title" data-i18n="screenshots_title">SCREENSHOT</h2>
-      <div class="phone-showcase">
-        <div class="phone active">
-          <img src="screenshot_01.png" alt="Battle Screen — Word Striker" loading="lazy">
+    <section id="features" class="section section-dark">
+      <div class="section-inner">
+        <h2 class="section-title" data-i18n="features_title">FITUR GAME</h2>
+        <div class="features-list">
+          <div class="feature-item">
+            <span class="feature-tag tag-gold">OMEGA LINK</span>
+            <span data-i18n="feature_1">10 kata berurutan dengan huruf awal sama = damage ×5!</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-tag tag-purple">MYSTIC COMBO</span>
+            <span data-i18n="feature_2">10 weapon discovery berturut-turut = bonus +100.000 damage!</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-tag tag-green">ACHIEVEMENTS</span>
+            <span data-i18n="feature_3">Koleksi semua kata yang pernah ditemukan, lengkap dengan statistik rarity.</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-tag tag-blue">BOSS SKILLS</span>
+            <span data-i18n="feature_4">Setiap bos punya 4 skill mematikan: damage reduction, timer drain, regen &amp; rage regen!</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-tag tag-red">OFFLINE READY</span>
+            <span data-i18n="feature_5">Permainan inti 100% offline! Internet opsional hanya untuk Hall of Legends &amp; Rewarded Ads (+30s).</span>
+          </div>
         </div>
-        <div class="phone">
-          <img src="screenshot_02.png" alt="Achievement Screen — Word Striker" loading="lazy">
+      </div>
+    </section>
+
+    <section id="updates" class="section section-dark updates-section">
+      <div class="section-inner">
+        <div class="section-heading">
+          <span class="section-eyebrow" data-i18n="updates_eyebrow">PATCH NOTES</span>
+          <h2 class="section-title" data-i18n="updates_title">UPDATE TERBARU</h2>
         </div>
-        <div class="phone">
-          <img src="screenshot_03.png" alt="Combo Discovery — Word Striker" loading="lazy">
+        <div class="update-card">
+          <div class="update-card-head">
+            <span class="update-version">v1.4.0</span>
+            <span class="update-pill">PATCH NOTE</span>
+          </div>
+          <h3 data-i18n="updates_headline">Ekspansi 3 Episode &amp; Dukungan Dwibahasa!</h3>
+          <div class="update-grid">
+            <div class="update-panel">
+              <p class="update-intro" data-i18n="updates_new_label">Yang baru:</p>
+              <ul class="update-list">
+                <li data-i18n="updates_new_1">Episode 2 (Bandung — Maung Siliwangi) &amp; Episode 3 (Bali — Leak Barong)</li>
+                <li data-i18n="updates_new_2">Pilihan bahasa Indonesia (id-ID) &amp; English (en-US)</li>
+                <li data-i18n="updates_new_3">Hall of Legends online (opsional) dengan antrean sinkronisasi otomatis</li>
+                <li data-i18n="updates_new_4">Hall of Achievement &amp; ratusan kata rahasia Nusantara</li>
+              </ul>
+            </div>
+            <div class="update-panel accent-panel">
+              <p class="update-intro" data-i18n="updates_focus_label">Fokus utama:</p>
+              <ul class="update-list">
+                <li data-i18n="updates_focus_1">Tetap 100% dapat dimainkan secara offline kapan saja</li>
+                <li data-i18n="updates_focus_2">Optimasi ukuran aset WebP &amp; audio MP3 lebih ringan</li>
+                <li data-i18n="updates_focus_3">Peningkatan performa, stabilitas, dan keseimbangan Damage Meta</li>
+              </ul>
+            </div>
+          </div>
+          <p class="update-thanks" data-i18n="updates_thanks">Terima kasih telah memainkan Word Striker!</p>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="terms" class="section">
-    <div class="section-inner">
-      <h2 class="section-title">TERMS OF SERVICE</h2>
-      <div class="privacy-content">
-        <h3>Acceptance</h3>
-        <p>By downloading and using Word Striker, you agree to these terms.</p>
-        <h3>License</h3>
-        <p>Word Striker is licensed for personal, non-commercial use.</p>
-        <h3>Advertisements</h3>
-        <p>Rewarded advertisements are optional. No purchase is required to complete the game.</p>
-        <h3>Limitation</h3>
-        <p>The game is provided "as is" without warranties.</p>
+    <section id="screenshots" class="section">
+      <div class="section-inner">
+        <h2 class="section-title" data-i18n="screenshots_title">SCREENSHOT</h2>
+        <div class="phone-showcase">
+          <div class="phone active">
+            <img src="screenshot_01.webp" alt="Battle Screen — Word Striker" width="540" height="960" loading="lazy">
+          </div>
+          <div class="phone">
+            <img src="screenshot_02.webp" alt="Achievement Screen — Word Striker" width="540" height="1200" loading="lazy">
+          </div>
+          <div class="phone">
+            <img src="screenshot_03.webp" alt="Combo Discovery — Word Striker" width="540" height="1200" loading="lazy">
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="privacy" class="section section-dark">
-    <div class="section-inner">
-      <h2 class="section-title" data-i18n="privacy_title">KEBIJAKAN PRIVASI</h2>
-      <div class="privacy-content">
-
-        <h3 data-i18n="privacy_section_data_title">1. Data yang Kami Kumpulkan</h3>
-        <p data-i18n="privacy_section_data">Word Striker <strong>tidak</strong> mengumpulkan, menyimpan, atau membagikan data pribadi. Aplikasi berjalan sepenuhnya offline tanpa pemrosesan server[...]
-
-        <h3 data-i18n="privacy_section_ads_title">2. Iklan</h3>
-        <p data-i18n="privacy_section_ads">Word Striker menggunakan <strong>Google AdMob</strong> untuk rewarded video ads (opsional — tonton iklan untuk +30 detik). AdMob dapat mengumpulkan de[...]
-
-        <h3 data-i18n="privacy_section_storage_title">3. Penyimpanan Lokal</h3>
-        <p data-i18n="privacy_section_storage">Aplikasi menggunakan <code>shared_preferences</code> untuk menyimpan:
-          <span lang="id"><br>• Kata-kata yang sudah ditemukan<br>• Total damage akumulasi</span>
-          <span lang="en"><br>• Words you have discovered<br>• Total accumulated damage</span>
-          <br><strong data-i18n="privacy_section_storage_note">Data ini tidak pernah meninggalkan perangkat Anda.</strong>
-        </p>
-
-        <h3 data-i18n="privacy_section_third_title">4. Layanan Pihak Ketiga</h3>
-        <table class="privacy-table">
-          <tr>
-            <th data-i18n="privacy_table_service">Layanan</th>
-            <th data-i18n="privacy_table_purpose">Tujuan</th>
-            <th data-i18n="privacy_table_policy">Kebijakan Privasi</th>
-          </tr>
-          <tr><td>Google AdMob</td><td data-i18n="privacy_table_ads_purpose">Rewarded video ads</td><td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td></tr>
-          <tr><td>Google Fonts</td><td data-i18n="privacy_table_fonts_purpose">Font game (Press Start 2P)</td><td><a href="https://developers.google.com/fonts/faq/privacy" target="_blank">Google Fonts Privacy</a></td></tr>
-        </table>
-
-        <h3 data-i18n="privacy_section_children_title">5. Privasi Anak</h3>
-        <p data-i18n="privacy_section_children">Word Striker tidak dengan sengaja mengumpulkan data dari anak di bawah 13 tahun. Aplikasi tidak memerlukan akun atau informasi pribadi.</p>
-
-        <h3 data-i18n="privacy_section_contact_title">6. Kontak</h3>
-        <p data-i18n="privacy_section_contact">Untuk pertanyaan: <a href="mailto:dbanie@email.com">dbanie@email.com</a></p>
-
-        <p class="privacy-footer" data-i18n="privacy_footer">Kebijakan ini dapat diperbarui. Perubahan akan tercermin di halaman ini.</p>
+    <section id="terms" class="section">
+      <div class="section-inner">
+        <h2 class="section-title" data-i18n="terms_title">SYARAT &amp; KETENTUAN</h2>
+        <div class="privacy-content">
+          <h3 data-i18n="terms_accept_title">Persetujuan</h3>
+          <p data-i18n="terms_accept">Dengan mengunduh dan memainkan Word Striker, Anda menyetujui ketentuan penggunaan ini.</p>
+          <h3 data-i18n="terms_license_title">Lisensi</h3>
+          <p data-i18n="terms_license">Word Striker dilisensikan untuk penggunaan pribadi dan non-komersial.</p>
+          <h3 data-i18n="terms_ads_title">Iklan &amp; Mode Offline</h3>
+          <p data-i18n="terms_ads">Seluruh gameplay inti dapat dimainkan secara offline. Iklan berhadiah (rewarded ads) dan pengiriman skor Hall of Legends bersifat opsional.</p>
+          <h3 data-i18n="terms_limit_title">Batasan</h3>
+          <p data-i18n="terms_limit">Game ini disediakan "sebagaimana adanya" tanpa jaminan tersurat maupun tersirat.</p>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <section id="privacy" class="section section-dark">
+      <div class="section-inner">
+        <h2 class="section-title" data-i18n="privacy_title">KEBIJAKAN PRIVASI</h2>
+        <div class="privacy-content">
+
+          <h3 data-i18n="privacy_section_data_title">1. Data &amp; Mode Offline</h3>
+          <p data-i18n="privacy_section_data">Permainan inti Word Striker dapat dimainkan <strong>100% secara offline</strong> dan tidak memerlukan akun atau data pribadi. Jika Anda memilih terhubung ke internet untuk fitur opsional <strong>Hall of Legends</strong>, hanya nama panggilan (nickname), skor, kata terbaik, dan progres episode yang dikirim ke layanan leaderboard online.</p>
+
+          <h3 data-i18n="privacy_section_ads_title">2. Iklan</h3>
+          <p data-i18n="privacy_section_ads">Word Striker menggunakan <strong>Google AdMob</strong> untuk rewarded video ads (opsional — tonton iklan untuk +30 detik). AdMob dapat mengumpulkan device identifier dan data penggunaan sesuai <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Kebijakan Privasi Google</a>.</p>
+
+          <h3 data-i18n="privacy_section_storage_title">3. Penyimpanan Lokal</h3>
+          <p data-i18n="privacy_section_storage">Aplikasi menggunakan <code>shared_preferences</code> untuk menyimpan progres permainan secara lokal:<br>• Kata-kata yang sudah ditemukan &amp; progres episode<br>• Total damage akumulasi &amp; preferensi bahasa<br>• Antrean skor lokal saat bermain offline<br><strong>Data lokal Anda tetap tersimpan di perangkat Anda.</strong></p>
+
+          <h3 data-i18n="privacy_section_third_title">4. Layanan Pihak Ketiga</h3>
+          <div class="table-scroll">
+            <table class="privacy-table" aria-label="Third-Party Services">
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="privacy_table_service">Layanan</th>
+                  <th scope="col" data-i18n="privacy_table_purpose">Tujuan</th>
+                  <th scope="col" data-i18n="privacy_table_policy">Kebijakan Privasi</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Google AdMob</td><td data-i18n="privacy_table_ads_purpose">Rewarded video ads (opsional)</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a></td></tr>
+                <tr><td>Google Fonts</td><td data-i18n="privacy_table_fonts_purpose">Font game (Press Start 2P)</td><td><a href="https://developers.google.com/fonts/faq/privacy" target="_blank" rel="noopener noreferrer">Google Fonts Privacy</a></td></tr>
+                <tr><td>Cloudflare Workers &amp; D1</td><td data-i18n="privacy_table_lb_purpose">Leaderboard Hall of Legends (opsional)</td><td><a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">cloudflare.com/privacypolicy</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 data-i18n="privacy_section_children_title">5. Privasi Anak</h3>
+          <p data-i18n="privacy_section_children">Word Striker tidak dengan sengaja mengumpulkan data dari anak di bawah 13 tahun. Aplikasi tidak memerlukan pendaftaran akun.</p>
+
+          <h3 data-i18n="privacy_section_contact_title">6. Kontak</h3>
+          <p data-i18n="privacy_section_contact">Untuk pertanyaan mengenai privasi, hubungi pengembang melalui halaman resmi <a href="https://play.google.com/store/apps/details?id=com.dbanie.wordstriker" target="_blank" rel="noopener noreferrer">Google Play Word Striker</a>.</p>
+
+          <p class="privacy-footer" data-i18n="privacy_footer">Kebijakan ini dapat diperbarui. Perubahan akan tercermin di halaman ini.</p>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer class="footer">
-    <p>⬡ WORD STRIKER &mdash; 2026</p>
+    <p><span aria-hidden="true">⬡</span> WORD STRIKER &mdash; 2026</p>
     <p class="footer-small" data-i18n="footer_made">Dibuat dengan ❤️ dari Indonesia untuk dunia.</p>
     <div class="footer-links">
-      <a href="https://paypal.me/dbanieMarzQnx" target="_blank" class="support-btn">☕ SUPPORT</a>
+      <a href="https://paypal.me/dbanieMarzQnx" target="_blank" rel="noopener noreferrer" class="support-btn">☕ SUPPORT</a>
     </div>
   </footer>
 
-  <div id="victoryOverlay" class="victory-overlay">
-  <div class="victory-box">
-    <button class="victory-close" id="victoryClose">✕</button>
+  <div id="victoryOverlay" class="victory-overlay" role="dialog" aria-modal="true" aria-labelledby="victoryTitle">
+    <div class="victory-box">
+      <button class="victory-close" id="victoryClose" aria-label="Close">✕</button>
 
-    <h1>⚔️ SI MANIS DEFEATED</h1>
-    <p>Congratulations. Only a small percentage of players ever reach this screen.</p>
+      <h2 id="victoryTitle" data-i18n="victory_title">⚔️ SI MANIS DEFEATED</h2>
+      <p data-i18n="victory_desc">Selamat! Hanya sedikit pemain yang berhasil mencapai layar ini.</p>
 
-    <a href="https://play.google.com/store/apps/details?id=com.dbanie.wordstriker" class="badge google-play" id="victoryCta">
-      CONTINUE THE JOURNEY
-    </a>
+      <a href="https://play.google.com/store/apps/details?id=com.dbanie.wordstriker" target="_blank" rel="noopener noreferrer" class="badge google-play" id="victoryCta" data-i18n="victory_cta">
+        LANJUTKAN PERTUALANGAN
+      </a>
+    </div>
   </div>
-</div>
 
-  <div id="comboExplosion"></div>
-  <div id="liveFeed"></div>
-  <div id="toast" class="toast hidden"></div>
-  <div id="legendaryPopup" class="legendary-popup">
-    <div class="legendary-title">⚡ LEGENDARY DISCOVERY</div>
+  <div id="comboExplosion" aria-hidden="true"></div>
+  <div id="liveFeed" aria-live="polite"></div>
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  <div id="legendaryPopup" class="legendary-popup" aria-live="polite">
+    <div class="legendary-title" data-i18n="legendary_title">⚡ LEGENDARY DISCOVERY</div>
     <div class="legendary-name">GATOTKACA</div>
     <div class="legendary-damage">+100000 DAMAGE</div>
   </div>
-  <audio id="battleBgm" loop preload="auto">
-    <source src="bgm/battle_bgm.wav" type="audio/wav">
+  <audio id="battleBgm" loop preload="none">
+    <source src="bgm/battle_bgm.mp3" type="audio/mpeg">
   </audio>
   <script src="script.js"></script>
 </body>

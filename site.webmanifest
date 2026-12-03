@@ -1,6 +1,9 @@
 {
   "name": "Word Striker",
   "short_name": "Word Striker",
+  "description": "Game puzzle kata Nusantara. Mainkan offline, temukan senjata rahasia, kalahkan 3 bos epik!",
+  "start_url": "/",
+  "scope": "/",
   "icons": [
     {
       "src": "/web-app-manifest-192x192.png",
