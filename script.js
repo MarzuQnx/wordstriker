@@ -329,15 +329,51 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }, 2000)
 
-  // --- Infinite Phone Marquee ---
-  const phoneTrack = document.getElementById('phoneTrack')
-  if (phoneTrack) {
-    const originals = Array.from(phoneTrack.children)
+  // --- Infinite Phone Carousel (Auto-scroll + Drag) ---
+  const showcase = document.getElementById('phoneShowcase')
+  if (showcase) {
+    const originals = Array.from(showcase.children)
     originals.forEach(node => {
       const clone = node.cloneNode(true)
       clone.setAttribute('aria-hidden', 'true')
-      phoneTrack.appendChild(clone)
+      showcase.appendChild(clone)
     })
+
+    let isDown = false
+    let isHovered = false
+    let startX = 0
+    let startScroll = 0
+
+    showcase.addEventListener('mouseenter', () => { isHovered = true })
+    showcase.addEventListener('mouseleave', () => { isHovered = false; isDown = false; showcase.classList.remove('dragging') })
+    showcase.addEventListener('mousedown', e => {
+      isDown = true
+      startX = e.pageX - showcase.offsetLeft
+      startScroll = showcase.scrollLeft
+      showcase.classList.add('dragging')
+    })
+    window.addEventListener('mouseup', () => {
+      isDown = false
+      showcase.classList.remove('dragging')
+    })
+    showcase.addEventListener('mousemove', e => {
+      if (!isDown) return
+      e.preventDefault()
+      const x = e.pageX - showcase.offsetLeft
+      showcase.scrollLeft = startScroll - (x - startX)
+    })
+
+    function tickCarousel() {
+      if (!document.hidden && !isDown && !isHovered && !prefersReducedMotion) {
+        showcase.scrollLeft += 0.8
+        const half = showcase.scrollWidth / 2
+        if (half > 0 && showcase.scrollLeft >= half) {
+          showcase.scrollLeft -= half
+        }
+      }
+      requestAnimationFrame(tickCarousel)
+    }
+    requestAnimationFrame(tickCarousel)
   }
 
   // --- Floating Weapon Discovery ---
