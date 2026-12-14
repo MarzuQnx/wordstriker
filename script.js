@@ -329,37 +329,15 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }, 2000)
 
-  // --- Phone Carousel ---
-  const showcase = document.getElementById('phoneShowcase')
-  const phones = document.querySelectorAll('.phone')
-  const dots = document.querySelectorAll('#carouselDots .dot')
-  if (phones.length) {
-    let active = 0
-    function setSlide(idx, scrollToCard = false) {
-      active = ((idx % phones.length) + phones.length) % phones.length
-      phones.forEach((p, i) => p.classList.toggle('active', i === active))
-      dots.forEach((d, i) => d.classList.toggle('active', i === active))
-      if (scrollToCard && showcase && phones[active]) {
-        const card = phones[active]
-        const targetLeft = card.offsetLeft - (showcase.clientWidth - card.clientWidth) / 2
-        showcase.scrollTo({
-          left: Math.max(0, targetLeft),
-          behavior: prefersReducedMotion ? 'auto' : 'smooth',
-        })
-      }
-    }
-    dots.forEach(dot => {
-      dot.addEventListener('click', () => {
-        setSlide(Number(dot.dataset.index || 0), true)
-      })
+  // --- Infinite Phone Marquee ---
+  const phoneTrack = document.getElementById('phoneTrack')
+  if (phoneTrack) {
+    const originals = Array.from(phoneTrack.children)
+    originals.forEach(node => {
+      const clone = node.cloneNode(true)
+      clone.setAttribute('aria-hidden', 'true')
+      phoneTrack.appendChild(clone)
     })
-    phones.forEach((phone, idx) => {
-      phone.addEventListener('click', () => setSlide(idx, true))
-    })
-    setInterval(() => {
-      if (document.hidden) return
-      setSlide(active + 1, false)
-    }, 3000)
   }
 
   // --- Floating Weapon Discovery ---
