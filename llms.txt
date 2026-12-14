@@ -1,0 +1,25 @@
+# Word Striker
+
+> Word Striker is an offline-first Nusantara word puzzle RPG for Android where players form words from scrambled letters to unleash secret weapons and defeat mythical Indonesian bosses.
+
+## Overview
+- **Platform**: Android (`com.dbanie.wordstriker`)
+- **Latest Version**: 1.7.0
+- **Languages**: Indonesian (`id-ID`) and English (`en-US`)
+- **Offline Support**: Core gameplay (all 3 episodes, 254 secret combo words, dictionary, and local progress) runs 100% offline without requiring an account.
+- **Optional Online Features**: Hall of Legends global leaderboard (auto-syncs queued offline scores when connected) and optional Rewarded Ads (`+30s` extra time).
+
+## Episodes & Bosses
+1. **Episode 1 — Jakarta**: *Si Manis* (1,000,000 HP)
+2. **Episode 2 — Bandung**: *Maung Siliwangi* (1,200,000 HP)
+3. **Episode 3 — Bali**: *Leak Barong* (1,400,000 HP)
+
+## Core Mechanics
+- **4-Layer Combo System**: Weapon Discovery, Chain Combo, Omega Link (10 consecutive words sharing the same starting letter for 5× damage), and Category Synergy.
+- **254 Secret Words across 10 Categories**: `PUSAKA`, `WAYANG`, `LEGENDA`, `TOKOH`, `FAUNA`, `FLORA`, `MISTERI`, `LOKASI`, `MYTHS`, and `ELEMEN`.
+- **Tools & Progression**: World Map with 1–3★ Star Ratings, Hint, Shuffle, competitive badges, and First Kill tracking.
+
+## Links
+- [Official Website](https://wordstriker.marzuqnx.com/)
+- [Word List & Damage Catalog](https://wordstriker.marzuqnx.com/words.html)
+- [Google Play Store](https://play.google.com/store/apps/details?id=com.dbanie.wordstriker)

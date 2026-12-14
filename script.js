@@ -2,7 +2,7 @@ const i18n = {
   id: {
     title: 'Word Striker — Satu Kata Bisa Mengubah Takdir',
     nav_about: 'Tentang', nav_features: 'Fitur', nav_updates: 'Update',
-    nav_screenshots: 'Screenshot', nav_privacy: 'Privasi', nav_terms: 'TOS',
+    nav_screenshots: 'Screenshot', nav_words: 'Daftar Kata', nav_privacy: 'Privasi', nav_terms: 'TOS',
     hero_tagline: 'Satu kata bisa mengubah takdir.',
     hero_sub: 'Game puzzle kata Nusantara. Mainkan secara offline, temukan senjata rahasia, kalahkan 3 bos epik!',
     cta_challenge: 'TANTANG',
@@ -27,16 +27,20 @@ const i18n = {
     feature_5: 'Permainan inti 100% offline! Internet opsional hanya untuk Hall of Legends & Rewarded Ads (+30s).',
     updates_eyebrow: 'PATCH NOTES',
     updates_title: 'UPDATE TERBARU',
-    updates_headline: 'Ekspansi 3 Episode & Dukungan Dwibahasa!',
+    updates_headline: 'Update Besar 1.7.0 — Episode Baru, Badge Kompetitif & Hall of Legends!',
     updates_new_label: 'Yang baru:',
-    updates_new_1: 'Episode 2 (Bandung — Maung Siliwangi) & Episode 3 (Bali — Leak Barong)',
-    updates_new_2: 'Pilihan bahasa Indonesia (id-ID) & English (en-US)',
-    updates_new_3: 'Hall of Legends online (opsional) dengan antrean sinkronisasi otomatis',
-    updates_new_4: 'Hall of Achievement & ratusan kata rahasia Nusantara',
+    updates_new_1: 'Episode baru: Bandung & Bali',
+    updates_new_2: 'Peta Dunia & Star Rating (1–3★)',
+    updates_new_3: 'Bahasa Indonesia & English',
+    updates_new_4: 'Fitur Hint, Shuffle & panduan awal',
+    updates_new_5: 'UI Edge-to-Edge & HUD baru',
+    updates_new_6: 'Efek damage, haptic & skill bos',
     updates_focus_label: 'Fokus utama:',
-    updates_focus_1: 'Tetap 100% dapat dimainkan secara offline kapan saja',
-    updates_focus_2: 'Optimasi ukuran aset WebP & audio MP3 lebih ringan',
-    updates_focus_3: 'Peningkatan performa, stabilitas, dan keseimbangan Damage Meta',
+    updates_focus_1: 'Main offline & sinkronisasi otomatis',
+    updates_focus_2: 'Rekor Hall of Legends update tiap replay',
+    updates_focus_3: 'Sistem badge kompetitif & First Kill',
+    updates_focus_4: 'Perbaikan tanggal di Hall of Legends',
+    updates_focus_5: 'Perbaikan timer, audio & Android 15/16',
     updates_thanks: 'Terima kasih telah memainkan Word Striker!',
     screenshots_title: 'SCREENSHOT',
     terms_title: 'SYARAT & KETENTUAN',
@@ -76,7 +80,7 @@ const i18n = {
   en: {
     title: 'Word Striker — One Word Can Change Destiny',
     nav_about: 'About', nav_features: 'Features', nav_updates: 'Updates',
-    nav_screenshots: 'Screenshots', nav_privacy: 'Privacy', nav_terms: 'TOS',
+    nav_screenshots: 'Screenshots', nav_words: 'Word List', nav_privacy: 'Privacy', nav_terms: 'TOS',
     hero_tagline: 'One word can change destiny.',
     hero_sub: 'Nusantara word puzzle game. Play offline, discover secret weapons, defeat 3 epic bosses!',
     cta_challenge: 'CHALLENGE',
@@ -101,16 +105,20 @@ const i18n = {
     feature_5: 'Core game is 100% offline! Internet is optional only for Hall of Legends & Rewarded Ads (+30s).',
     updates_eyebrow: 'PATCH NOTES',
     updates_title: 'LATEST UPDATE',
-    updates_headline: '3-Episode Expansion & Bilingual Support!',
+    updates_headline: 'Major Update 1.7.0 — New Episodes, Competitive Badges & Hall of Legends!',
     updates_new_label: 'What\'s new:',
-    updates_new_1: 'Episode 2 (Bandung — Maung Siliwangi) & Episode 3 (Bali — Leak Barong)',
-    updates_new_2: 'Indonesian (id-ID) & English (en-US) language selection',
-    updates_new_3: 'Optional online Hall of Legends with automatic offline-queue sync',
-    updates_new_4: 'Hall of Achievement & hundreds of secret Nusantara words',
+    updates_new_1: 'New Episodes: Bandung & Bali',
+    updates_new_2: 'New World Map & 1–3★ Ratings',
+    updates_new_3: 'Indonesian & English support',
+    updates_new_4: 'Hint, Shuffle & starter guide',
+    updates_new_5: 'Edge-to-Edge UI & cleaner HUD',
+    updates_new_6: 'Damage FX, haptics & boss skills',
     updates_focus_label: 'Key focus:',
-    updates_focus_1: 'Remains 100% playable offline anytime',
-    updates_focus_2: 'WebP image & MP3 audio optimization for smaller app size',
-    updates_focus_3: 'Performance, stability, and Damage Meta balance improvements',
+    updates_focus_1: 'Offline play & auto-sync online',
+    updates_focus_2: 'Hall of Legends updates every replay',
+    updates_focus_3: 'Competitive badges & First Kill',
+    updates_focus_4: 'Fixed date display in Hall of Legends',
+    updates_focus_5: 'Fixed timer, audio & Android 15/16',
     updates_thanks: 'Thank you for playing Word Striker!',
     screenshots_title: 'SCREENSHOTS',
     terms_title: 'TERMS OF SERVICE',
@@ -422,6 +430,15 @@ document.addEventListener('DOMContentLoaded', () => {
   })
 
   // --- Sticky Boss HP Bar ---
+  const navbar = document.querySelector('.navbar')
+  function syncNavHeight() {
+    if (!navbar) return
+    const h = Math.round(navbar.getBoundingClientRect().height)
+    document.documentElement.style.setProperty('--nav-h', `${h}px`)
+  }
+  syncNavHeight()
+  window.addEventListener('resize', syncNavHeight)
+
   const stickyBoss = document.getElementById('stickyBoss')
   const stickyHpFill = document.getElementById('stickyHpFill')
   const stickyHpText = document.getElementById('stickyHpText')
@@ -436,7 +453,6 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // --- Scroll Boss HP + Dialog + Rage ---
-  const navbar = document.querySelector('.navbar')
   const bossHpFill = document.getElementById('bossHpFill')
   const bossHpText = document.getElementById('bossHpText')
   const bossDialog = document.getElementById('bossDialog')
