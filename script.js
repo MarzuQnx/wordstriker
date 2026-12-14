@@ -11,6 +11,10 @@ const i18n = {
     bgm_on: '🔊 BGM ON',
     bgm_off: '🔇 BGM OFF',
     support_dev: '☕ SUPPORT DEVELOPMENT',
+    fk_badge: '🏆 WORLD FIRST KILL • EPISODE 1',
+    fk_title: 'SI MANIS TELAH DIKALAHKAN!',
+    fk_by: 'Ditaklukkan pertama kali oleh:',
+    fk_sub: 'Si Manis (Ancol, Jakarta — 1.000.000 HP) resmi tumbang! Episode 2 (Bandung) & Episode 3 (Bali) masih menanti penakluk berikutnya.',
     about_title: 'APA ITU WORD STRIKER?',
     about_1: 'Ratusan senjata tersembunyi menunggu ditemukan — dari keris pusaka hingga nuklir pemusnah.',
     about_2_title: '3 Episode Boss',
@@ -25,6 +29,7 @@ const i18n = {
     feature_3: 'Koleksi semua kata yang pernah ditemukan, lengkap dengan statistik rarity.',
     feature_4: 'Setiap bos punya 4 skill mematikan: damage reduction, timer drain, regen & rage regen!',
     feature_5: 'Permainan inti 100% offline! Internet opsional hanya untuk Hall of Legends & Rewarded Ads (+30s).',
+    feature_6: 'Papan peringkat global online dengan badge kompetitif, World First Kill, & update rekor tiap replay!',
     updates_eyebrow: 'PATCH NOTES',
     updates_title: 'UPDATE TERBARU',
     updates_headline: 'Update Besar 1.7.0 — Episode Baru, Badge Kompetitif & Hall of Legends!',
@@ -89,6 +94,10 @@ const i18n = {
     bgm_on: '🔊 BGM ON',
     bgm_off: '🔇 BGM OFF',
     support_dev: '☕ SUPPORT DEVELOPMENT',
+    fk_badge: '🏆 WORLD FIRST KILL • EPISODE 1',
+    fk_title: 'SI MANIS HAS BEEN DEFEATED!',
+    fk_by: 'First conquered by:',
+    fk_sub: 'Si Manis (Ancol, Jakarta — 1,000,000 HP) has fallen! Episode 2 (Bandung) & Episode 3 (Bali) still await their first conquerors.',
     about_title: 'WHAT IS WORD STRIKER?',
     about_1: 'Hundreds of hidden weapons await discovery — from sacred kris blades to nuclear warheads.',
     about_2_title: '3 Boss Episodes',
@@ -103,6 +112,7 @@ const i18n = {
     feature_3: 'Collection of every word ever discovered, complete with rarity statistics.',
     feature_4: 'Every boss has 4 deadly skills: damage reduction, timer drain, regen & rage regen!',
     feature_5: 'Core game is 100% offline! Internet is optional only for Hall of Legends & Rewarded Ads (+30s).',
+    feature_6: 'Global online leaderboard with competitive badges, World First Kill, & score updates on every replay!',
     updates_eyebrow: 'PATCH NOTES',
     updates_title: 'LATEST UPDATE',
     updates_headline: 'Major Update 1.7.0 — New Episodes, Competitive Badges & Hall of Legends!',
@@ -320,25 +330,35 @@ document.addEventListener('DOMContentLoaded', () => {
   }, 2000)
 
   // --- Phone Carousel ---
+  const showcase = document.getElementById('phoneShowcase')
   const phones = document.querySelectorAll('.phone')
   const dots = document.querySelectorAll('#carouselDots .dot')
   if (phones.length) {
     let active = 0
-    function setSlide(idx) {
-      active = idx % phones.length
+    function setSlide(idx, scrollToCard = false) {
+      active = ((idx % phones.length) + phones.length) % phones.length
       phones.forEach((p, i) => p.classList.toggle('active', i === active))
       dots.forEach((d, i) => d.classList.toggle('active', i === active))
+      if (scrollToCard && showcase && phones[active]) {
+        const card = phones[active]
+        const targetLeft = card.offsetLeft - (showcase.clientWidth - card.clientWidth) / 2
+        showcase.scrollTo({
+          left: Math.max(0, targetLeft),
+          behavior: prefersReducedMotion ? 'auto' : 'smooth',
+        })
+      }
     }
     dots.forEach(dot => {
       dot.addEventListener('click', () => {
-        const idx = Number(dot.dataset.index || 0)
-        setSlide(idx)
-        phones[idx]?.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', inline: 'center', block: 'nearest' })
+        setSlide(Number(dot.dataset.index || 0), true)
       })
+    })
+    phones.forEach((phone, idx) => {
+      phone.addEventListener('click', () => setSlide(idx, true))
     })
     setInterval(() => {
       if (document.hidden) return
-      setSlide(active + 1)
+      setSlide(active + 1, false)
     }, 3000)
   }
 

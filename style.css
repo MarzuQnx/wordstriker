@@ -25,7 +25,7 @@ body {
   background: var(--bg);
   color: var(--text);
   line-height: 1.7;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* --- Navbar --- */
@@ -226,7 +226,7 @@ body {
 .badge.google-play:hover { box-shadow: 0 6px 28px rgba(255,255,255,0.25); }
 
 /* --- Sections --- */
-.section { padding: 80px 24px; }
+.section { padding: 80px 24px; scroll-margin-top: var(--nav-h, 64px); }
 .section-dark { background: var(--bg2); }
 .section-inner { max-width: 900px; margin: 0 auto; }
 
@@ -536,21 +536,29 @@ body {
 /* --- Phone Carousel --- */
 .phone-showcase {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   align-items: center;
-  gap: 32px;
+  gap: 24px;
+  padding: 28px 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
   perspective: 1200px;
 }
+.phone-showcase::-webkit-scrollbar { display: none; }
 
 .phone {
-  width: 240px;
+  flex: 0 0 220px;
+  width: 220px;
+  scroll-snap-align: center;
   border-radius: 32px;
   padding: 10px;
   background: #111;
   border: 2px solid rgba(255,255,255,.1);
-  transform: scale(.85);
-  opacity: .5;
-  transition: .6s ease;
+  transform: scale(.88);
+  opacity: .55;
+  cursor: pointer;
+  transition: .5s ease;
 }
 
 .phone.active {
@@ -1276,3 +1284,70 @@ body {
   text-decoration: none;
 }
 .footer-nav a:hover { color: var(--accent); }
+
+/* --- Promo Banner --- */
+.promo-banner-wrap {
+  margin-bottom: 24px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 215, 0, 0.25);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+.promo-banner-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* --- World First Kill Announcement --- */
+.first-kill-banner {
+  padding: 28px 24px 0;
+  position: relative;
+  z-index: 2;
+}
+.fk-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 28px 24px;
+  text-align: center;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(220, 38, 38, 0.22), rgba(255, 215, 0, 0.14), rgba(13, 13, 26, 0.92));
+  border: 2px solid rgba(255, 215, 0, 0.55);
+  box-shadow: 0 0 40px rgba(255, 215, 0, 0.18), 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+.fk-badge {
+  display: inline-block;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 9px;
+  color: #0D0D1A;
+  background: var(--accent);
+  padding: 6px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+  letter-spacing: 0.5px;
+}
+.fk-title {
+  font-family: 'Press Start 2P', monospace;
+  font-size: clamp(14px, 3vw, 22px);
+  color: #fff;
+  text-shadow: 0 0 20px rgba(255, 215, 0, 0.45);
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+.fk-player {
+  font-size: 16px;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+.fk-player strong {
+  font-family: 'Press Start 2P', monospace;
+  font-size: clamp(12px, 2.5vw, 16px);
+  color: var(--accent);
+  margin-left: 4px;
+}
+.fk-sub {
+  font-size: 13px;
+  color: var(--text-dim);
+  max-width: 640px;
+  margin: 0 auto;
+}
