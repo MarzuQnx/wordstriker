@@ -65,22 +65,48 @@
 <body>
   <canvas id="pixelParticles" aria-hidden="true"></canvas>
   <canvas id="pixelFog" aria-hidden="true"></canvas>
-  <nav class="navbar" aria-label="Main Navigation">
+
+  <header class="navbar">
     <div class="nav-inner">
-      <span class="nav-logo"><span aria-hidden="true">⬡</span> WORD STRIKER</span>
-      <div class="nav-right">
-        <div class="nav-links">
-          <a href="#about" data-i18n="nav_about">Tentang</a>
-          <a href="#features" data-i18n="nav_features">Fitur</a>
-          <a href="#updates" data-i18n="nav_updates">Update</a>
-          <a href="#screenshots" data-i18n="nav_screenshots">Screenshot</a>
-          <a href="#privacy" data-i18n="nav_privacy">Privasi</a>
-          <a href="#terms" data-i18n="nav_terms">TOS</a>
-        </div>
+      <a href="#" class="nav-logo" aria-label="Word Striker Home">
+        <span class="nav-logo-mark" aria-hidden="true">⬡</span>
+        <span>WORD STRIKER</span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#about" data-i18n="nav_about">Tentang</a>
+        <a href="#features" data-i18n="nav_features">Fitur</a>
+        <a href="#updates" data-i18n="nav_updates">Update</a>
+        <a href="#screenshots" data-i18n="nav_screenshots">Screenshot</a>
+      </nav>
+      <div class="nav-actions">
         <button class="lang-toggle" id="langToggle" aria-label="Switch language">EN</button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
     </div>
-  </nav>
+  </header>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="drawer-head">
+      <span class="nav-logo"><span class="nav-logo-mark" aria-hidden="true">⬡</span> WORD STRIKER</span>
+      <button class="drawer-close" id="drawerClose" aria-label="Close menu">✕</button>
+    </div>
+    <nav class="drawer-links">
+      <a href="#about" data-i18n="nav_about">Tentang</a>
+      <a href="#features" data-i18n="nav_features">Fitur</a>
+      <a href="#updates" data-i18n="nav_updates">Update</a>
+      <a href="#screenshots" data-i18n="nav_screenshots">Screenshot</a>
+      <a href="#privacy" data-i18n="nav_privacy">Privasi</a>
+      <a href="#terms" data-i18n="nav_terms">TOS</a>
+    </nav>
+    <div class="drawer-footer">
+      <a href="https://play.google.com/store/apps/details?id=com.dbanie.wordstriker" target="_blank" rel="noopener noreferrer" class="drawer-cta" data-i18n="drawer_play">⚔️ MAIN DI GOOGLE PLAY</a>
+    </div>
+  </aside>
 
   <div id="stickyBoss" class="sticky-boss hidden" aria-live="polite">
     <span class="sticky-boss-label">👹 SI MANIS</span>
@@ -149,6 +175,27 @@
             <div class="about-icon" aria-hidden="true">🇮🇩</div>
             <h3 data-i18n="about_4_title">Offline &amp; Dwibahasa</h3>
             <p data-i18n="about_4">Bisa dimainkan 100% offline dengan pilihan bahasa Indonesia &amp; English serta nuansa Nusantara.</p>
+          </div>
+        </div>
+
+        <div class="episodes-showcase">
+          <h3 class="episodes-heading" data-i18n="episodes_title">3 EPISODE NUSANTARA</h3>
+          <div class="episodes-grid">
+            <div class="episode-card">
+              <span class="episode-badge">EP 1 • JAKARTA</span>
+              <h4>Si Manis</h4>
+              <p class="episode-hp">1,000,000 HP</p>
+            </div>
+            <div class="episode-card">
+              <span class="episode-badge">EP 2 • BANDUNG</span>
+              <h4>Maung Siliwangi</h4>
+              <p class="episode-hp">1,200,000 HP</p>
+            </div>
+            <div class="episode-card">
+              <span class="episode-badge">EP 3 • BALI</span>
+              <h4>Leak Barong</h4>
+              <p class="episode-hp">1,400,000 HP</p>
+            </div>
           </div>
         </div>
       </div>
@@ -221,7 +268,7 @@
     <section id="screenshots" class="section">
       <div class="section-inner">
         <h2 class="section-title" data-i18n="screenshots_title">SCREENSHOT</h2>
-        <div class="phone-showcase">
+        <div class="phone-showcase" id="phoneShowcase">
           <div class="phone active">
             <img src="screenshot_01.webp" alt="Battle Screen — Word Striker" width="540" height="960" loading="lazy">
           </div>
@@ -231,6 +278,11 @@
           <div class="phone">
             <img src="screenshot_03.webp" alt="Combo Discovery — Word Striker" width="540" height="1200" loading="lazy">
           </div>
+        </div>
+        <div class="carousel-dots" id="carouselDots" aria-label="Screenshot slides">
+          <button class="dot active" data-index="0" aria-label="Screenshot 1"></button>
+          <button class="dot" data-index="1" aria-label="Screenshot 2"></button>
+          <button class="dot" data-index="2" aria-label="Screenshot 3"></button>
         </div>
       </div>
     </section>
@@ -298,6 +350,12 @@
   <footer class="footer">
     <p><span aria-hidden="true">⬡</span> WORD STRIKER &mdash; 2026</p>
     <p class="footer-small" data-i18n="footer_made">Dibuat dengan ❤️ dari Indonesia untuk dunia.</p>
+    <div class="footer-nav">
+      <a href="#about" data-i18n="nav_about">Tentang</a>
+      <a href="#features" data-i18n="nav_features">Fitur</a>
+      <a href="#privacy" data-i18n="nav_privacy">Privasi</a>
+      <a href="#terms" data-i18n="nav_terms">TOS</a>
+    </div>
     <div class="footer-links">
       <a href="https://paypal.me/dbanieMarzQnx" target="_blank" rel="noopener noreferrer" class="support-btn">☕ SUPPORT</a>
     </div>

@@ -6,6 +6,8 @@ const i18n = {
     hero_tagline: 'Satu kata bisa mengubah takdir.',
     hero_sub: 'Game puzzle kata Nusantara. Mainkan secara offline, temukan senjata rahasia, kalahkan 3 bos epik!',
     cta_challenge: 'TANTANG',
+    drawer_play: '⚔️ MAIN DI GOOGLE PLAY',
+    episodes_title: '3 EPISODE NUSANTARA',
     bgm_on: '🔊 BGM ON',
     bgm_off: '🔇 BGM OFF',
     support_dev: '☕ SUPPORT DEVELOPMENT',
@@ -78,6 +80,8 @@ const i18n = {
     hero_tagline: 'One word can change destiny.',
     hero_sub: 'Nusantara word puzzle game. Play offline, discover secret weapons, defeat 3 epic bosses!',
     cta_challenge: 'CHALLENGE',
+    drawer_play: '⚔️ PLAY ON GOOGLE PLAY',
+    episodes_title: '3 NUSANTARA EPISODES',
     bgm_on: '🔊 BGM ON',
     bgm_off: '🔇 BGM OFF',
     support_dev: '☕ SUPPORT DEVELOPMENT',
@@ -189,8 +193,30 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
+  // --- Mobile Drawer ---
+  const menuToggle = document.getElementById('menuToggle')
+  const mobileDrawer = document.getElementById('mobileDrawer')
+  const drawerBackdrop = document.getElementById('drawerBackdrop')
+  const drawerClose = document.getElementById('drawerClose')
+
+  function setDrawerOpen(open) {
+    if (!mobileDrawer || !drawerBackdrop || !menuToggle) return
+    mobileDrawer.classList.toggle('open', open)
+    drawerBackdrop.classList.toggle('open', open)
+    mobileDrawer.setAttribute('aria-hidden', String(!open))
+    drawerBackdrop.setAttribute('aria-hidden', String(!open))
+    menuToggle.setAttribute('aria-expanded', String(open))
+  }
+
+  menuToggle?.addEventListener('click', () => setDrawerOpen(true))
+  drawerClose?.addEventListener('click', () => setDrawerOpen(false))
+  drawerBackdrop?.addEventListener('click', () => setDrawerOpen(false))
+  window.addEventListener('keydown', e => {
+    if (e.key === 'Escape') setDrawerOpen(false)
+  })
+
   // --- Smooth scroll for nav links ---
-  document.querySelectorAll('.nav-links a[href^="#"]').forEach(a => {
+  document.querySelectorAll('.nav-links a[href^="#"], .drawer-links a[href^="#"], .footer-nav a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
       const href = a.getAttribute('href')
       if (!href || href.length < 2) return
@@ -198,6 +224,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const target = document.getElementById(id)
       if (target) {
         e.preventDefault()
+        setDrawerOpen(false)
         target.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'start' })
         history.replaceState(null, '', '#' + id)
       }
@@ -286,13 +313,24 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // --- Phone Carousel ---
   const phones = document.querySelectorAll('.phone')
+  const dots = document.querySelectorAll('#carouselDots .dot')
   if (phones.length) {
     let active = 0
+    function setSlide(idx) {
+      active = idx % phones.length
+      phones.forEach((p, i) => p.classList.toggle('active', i === active))
+      dots.forEach((d, i) => d.classList.toggle('active', i === active))
+    }
+    dots.forEach(dot => {
+      dot.addEventListener('click', () => {
+        const idx = Number(dot.dataset.index || 0)
+        setSlide(idx)
+        phones[idx]?.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', inline: 'center', block: 'nearest' })
+      })
+    })
     setInterval(() => {
       if (document.hidden) return
-      phones.forEach(p => p.classList.remove('active'))
-      active = (active + 1) % phones.length
-      phones[active].classList.add('active')
+      setSlide(active + 1)
     }, 3000)
   }
 
