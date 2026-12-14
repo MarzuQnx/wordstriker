@@ -260,7 +260,7 @@ document.addEventListener('DOMContentLoaded', () => {
     })
   }, { threshold: 0.08 })
 
-  document.querySelectorAll('.section, .about-card, .feature-item, .phone').forEach(el => {
+  document.querySelectorAll('.section, .about-card, .feature-item').forEach(el => {
     if (prefersReducedMotion) return
     el.style.opacity = '0'
     el.style.transform = 'translateY(24px)'

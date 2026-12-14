@@ -226,7 +226,7 @@ body {
 .badge.google-play:hover { box-shadow: 0 6px 28px rgba(255,255,255,0.25); }
 
 /* --- Sections --- */
-.section { padding: 80px 24px; scroll-margin-top: var(--nav-h, 64px); }
+.section { padding: 80px 24px; scroll-margin-top: calc(var(--nav-h, 64px) + 36px); }
 .section-dark { background: var(--bg2); }
 .section-inner { max-width: 900px; margin: 0 auto; }
 
